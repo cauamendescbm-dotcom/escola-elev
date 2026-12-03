@@ -9,6 +9,6 @@ author: "Gustavo Nardi"
 :::
 
 ::: {custom-style="Block Text"}
-**Manuscrito — versão 4 (na voz do autor)**
+**Manuscrito — versão 4.1 (na voz do autor)**
 Prefácio, dedicatória e agradecimentos entram na próxima etapa.
 :::
