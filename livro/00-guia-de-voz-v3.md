@@ -52,3 +52,15 @@ O autor reescreveu, com as próprias palavras, a abertura da Parte I. Esse texto
   - Nos exercícios, use as formas do "você": escreva, preencha, pegue, separe.
   - Na narração, o tom pode ser mais próximo ("deixa eu te contar", "imagine comigo"), desde que não se misture com o "tu".
 - **Pontuação:** depois de ponto final, a frase começa com maiúscula. Não comece frase com "mas" logo depois de ponto quando a vírgula resolve.
+
+## Revisão 4.1 (pedido do autor depois de ler o capítulo 1)
+
+- **Referência de qualidade:** a cena da luta de Jacó no capítulo 1. Ela emocionou o autor. Toda cena bíblica e todo caso do livro devem chegar a esse nível de envolvimento: detalhes, tensão, emoção, e a ligação com a vida do leitor costurada no meio da narrativa.
+- **Menos resumo, mais conexão.** Onde o texto anda apressado ou soa como síntese prática, desenvolva. Explique o porquê, mostre a cena, ligue a ideia ao que o leitor já viu em capítulos anteriores e faça perguntas que o levem a se enxergar. Leitura gostosa, sem pressa.
+- **Israel e a aliança** (capítulo 1, depois da cena de Jacó):
+  - O nome Israel vira o nome de uma nação, e essa nação não surgiu como um povo que um dia resolveu ter uma religião. A identidade dela nasceu de uma aliança, com história, promessa, identidade e responsabilidade.
+  - **Aplicação ao empresário:** toda empresa também nasce de uma aliança, com o cliente, com a equipe e com a família. Quando alguém perde a consciência da própria identidade e da própria aliança, começa a negociar princípios que antes eram inegociáveis: o prazo, a qualidade, a palavra dada, o jantar em casa.
+  - Desenvolva com profundidade e calor, sem tom de pregação.
+- **Eco no capítulo 10** (valores e cultura): "valor negociável não é valor; é preço". Retome a aliança do capítulo 1 e mostre que o dono que passa a tolerar o comportamento errado muitas vezes já tinha perdido, antes, a consciência da própria aliança.
+- **O final do livro (capítulo 14) precisa inspirar, não pesar.** O leitor deve fechar o livro com vontade de cuidar da própria identidade: acolhido, empolgado, com esperança e com um próximo passo claro. Nada de tom de despedida triste, de luto ou de "esse livro me moeu". Inspiração serena, sem euforia motivacional.
+- **Tamanho:** com o aprofundamento, os capítulos podem crescer para cerca de 2.900 a 3.300 palavras. O livro todo deve ficar abaixo de 50 mil palavras.
