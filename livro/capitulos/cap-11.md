@@ -14,6 +14,8 @@ Pedi que ele trouxesse os números no encontro seguinte, e ele trouxe: faturamen
 
 Descontado tudo, o restaurante dava prejuízo.
 
+Eu me lembro do silêncio daquela mesa. Ele pegou a caneta, refez a soma por conta própria, como quem procura um erro que salve o mês, e não encontrou nenhum. Do lado de fora da sala dava para ouvir o barulho da cozinha se preparando para o almoço, panela batendo, alguém gritando um pedido. A casa continuava cheia, e o dinheiro continuava indo embora.
+
 Ele ficou um tempo olhando para a folha. Depois disse, baixinho:
 
 "Eu achava que tinha uma empresa lucrativa. Na verdade, eu tinha uma empresa que sustentava a minha desorganização."
@@ -74,9 +76,15 @@ Quem não sabe esses cinco números toma decisões grandes com informação pequ
 
 Volte comigo, por um momento, ao irmão vendido que encontramos quando falamos de mágoa, aquele que saiu da prisão sem amargura para se apresentar ao faraó.
 
-José também foi o maior gestor financeiro da Antiguidade, e a regra que salvou o Egito cabe numa frase: nos sete anos de fartura, separar a quinta parte de tudo o que a terra produzisse.
+José também foi o maior gestor financeiro da Antiguidade. Lembra como tudo começou? O faraó teve dois sonhos que ninguém no palácio conseguia explicar. No primeiro, sete vacas gordas e bonitas saíam do rio Nilo e, logo depois, sete vacas magras e feias subiam atrás delas e as devoravam, sem que ficassem nem um pouco mais gordas. No segundo, sete espigas cheias eram engolidas por sete espigas secas, queimadas pelo vento. O rei acordou perturbado, e os sábios do Egito ficaram em silêncio.
+
+Foi aí que se lembraram do prisioneiro hebreu. José ouviu os sonhos e explicou: viriam sete anos de fartura como o Egito nunca tinha visto e, logo depois, sete anos de fome tão pesados que a fartura seria esquecida. Mas ele não parou na interpretação, e é isso que faz dele um gestor, e não só um intérprete. Ele entregou um plano. Coloque um homem prudente à frente da terra, nomeie administradores e, nos anos bons, recolha uma parte da colheita e guarde nas cidades.
+
+A regra que salvou o Egito cabe numa frase: nos sete anos de fartura, separar a quinta parte de tudo o que a terra produzisse.
 
 Vinte por cento. José não disse "guardem um pouquinho quando der". Ele estabeleceu uma regra, com número, antes de a tentação chegar. E a tentação dos anos bons é enorme. Quando o celeiro está cheio, todo mundo quer gastar, expandir, trocar de carro e abrir mais uma unidade.
+
+Pense no que foram aqueles sete anos para quem estava ao redor de José. Colheita recorde, ano após ano. O texto diz que ele juntou trigo como a areia do mar, em tanta quantidade que deixaram de contar (Gênesis 41:49). Imagine quantas vezes alguém deve ter dito a ele: "Para que guardar tanto? Olha como está tudo bem". E imagine a firmeza que foi preciso para continuar separando a quinta parte quando todos os números diziam que não havia perigo nenhum.
 
 Quando a fome veio, e veio pesada, o Egito tinha pão. As terras vizinhas vinham comprar de José, e o país que poderia ter sido destruído pela crise virou o celeiro do mundo.
 
@@ -123,6 +131,8 @@ Quem ouviu na infância que "dinheiro é sujo" sente culpa ao cobrar o preço ju
 A psicologia deu nome a isso. O psicólogo americano Brad Klontz e seus colegas estudaram aquilo que chamaram de roteiros de dinheiro: crenças sobre dinheiro aprendidas cedo, quase sempre em casa, que depois passam a guiar o que a gente faz com ele, sem pedir licença. Gastar demais, não conseguir guardar, fugir de olhar o extrato. Muitas vezes, não é falta de informação. É o roteiro antigo falando.
 
 Por isso nenhum curso de finanças resolve sozinho o problema de quem não resolveu a própria relação com o dinheiro. A pessoa aprende a planilha e continua repetindo o padrão. Os números da sua empresa não mostram só a sua gestão. Mostram também as suas crenças.
+
+E o dono do restaurante? Ele não fechou a casa nem trocou de ramo. Abriu uma conta separada na semana seguinte, definiu o próprio pró-labore e listou, uma por uma, as despesas da família que passavam pelo caixa. Algumas ele cortou, outras passou a pagar com o próprio salário. Mexeu no cardápio, tirou dois pratos que davam trabalho e quase nenhuma margem e renegociou com o fornecedor de carnes. Não ficou rico de um mês para o outro, mas, seis meses depois, me mostrou uma coisa que nunca tinha tido: um número de lucro que ele sabia de cor e que era verdadeiro. E me disse que, pela primeira vez em anos, dormia de domingo para segunda sem aquele aperto no peito.
 
 Salomão escreveu, há três mil anos, a frase que abre este capítulo: procure conhecer o estado das suas ovelhas e ponha o coração nos seus rebanhos. Perceba que ele não fala só em conhecer. Fala em pôr o coração. Pôr o coração nos números é olhar para o extrato com coragem, sem a mentira confortável do "mais ou menos".
 

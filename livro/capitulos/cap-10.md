@@ -54,6 +54,10 @@ No segundo filtro, Gideão leva os homens até a beira de um rio e manda todos b
 
 E por que tanto corte? A razão está escrita logo no começo da história, e é a parte que mais me interessa: para que Israel não se gabasse dizendo "a minha própria mão me livrou" (Juízes 7:2). Com trezentos, ninguém ia confundir a vitória com o tamanho do exército.
 
+E o que acontece depois é ainda mais impressionante. Na noite da batalha, Gideão divide os trezentos em três grupos. Cada homem recebe uma trombeta, um cântaro de barro vazio e uma tocha acesa escondida dentro do cântaro. Nada de espadas em punho. Eles descem no escuro e cercam o acampamento inimigo, cada um no ponto combinado. Ao sinal, quebram os cântaros ao mesmo tempo, as tochas aparecem de uma vez na escuridão, as trombetas soam e todos gritam juntos. O exército de Midiã, enorme, acorda em pânico e se desorganiza sozinho.
+
+Existe uma frase nesse relato que eu gostaria de ver escrita na parede de toda empresa, no lugar de muita placa bonita: "e ficou cada um no seu lugar" (Juízes 7:21). Trezentos homens, no escuro, sem ninguém para conferir, cada um exatamente onde tinha combinado estar. Nenhum saiu correndo na frente para aparecer, e nenhum ficou para trás esperando os outros resolverem. Isso, para mim, é a melhor definição de cultura que existe: gente que faz o combinado mesmo quando ninguém está vendo.
+
 Existem aqui duas lições para quem lidera uma empresa.
 
 A primeira está no primeiro filtro: ficaram os que escolheram ficar. O medo foi convidado a ir embora, e ninguém foi obrigado a lutar. Cultura forte é feita de gente que está ali pelos motivos certos, e um time menor de pessoas comprometidas vale mais do que um time grande de pessoas que só estão de passagem.
@@ -102,9 +106,15 @@ Na prática, isso cabe em três perguntas de entrevista que dizem mais do que qu
 
 O mesmo vale para promover. Se você promove quem bate a meta, mas atropela a cultura, está dizendo para a empresa inteira que os valores são negociáveis. E valor negociável não é valor. É preço.
 
+Eu quero que você pare um instante nessa frase, porque ela nos leva de volta ao começo do livro. Lembra da luta de Jacó, no capítulo 1, e do nome novo que ele recebeu ao amanhecer? Aquele nome, Israel, virou o nome de uma nação. E essa nação não nasceu de uma decisão de mercado nem de uma conveniência. Nasceu de uma aliança, com uma história, uma promessa, uma identidade e uma responsabilidade. Enquanto o povo lembrava quem era e com quem tinha se comprometido, sabia o que não se negocia. Toda vez que esquecia, começava a negociar, aos poucos, exatamente aquilo que antes era sagrado.
+
+Com a empresa acontece a mesma coisa. Ela também nasceu de uma aliança: com o cliente, a quem você prometeu entregar bem, com a equipe, a quem prometeu um lugar digno para trabalhar, e com a sua família, a quem prometeu um futuro melhor. O dono que hoje aceita o relatório atrasado, a meia verdade no orçamento e a grosseria do melhor vendedor quase nunca começou por aí. Antes de tolerar o comportamento errado nos outros, ele perdeu, em algum momento, a consciência da própria aliança. Por isso a cultura não se conserta só com regras novas. Ela se conserta quando o dono volta a lembrar quem ele é e o que prometeu.
+
 Eu sei que uma das decisões mais difíceis da liderança é desligar alguém que vende muito, mas envenena o ambiente. Quase todo dono adia. E quase todo dono, quando finalmente decide, descobre duas coisas. A primeira é que a equipe já sabia havia muito tempo e estava só esperando para ver se a placa era de verdade. A segunda é que o resultado não cai como ele temia. Muitas vezes sobe, porque as pessoas boas param de gastar energia se defendendo.
 
 Nem sempre, porém, o dono decide a tempo, e eu preciso te contar uma história que não terminou bem. A Sílvia (nome alterado) tinha uma escola de idiomas com a palavra "Respeito" pintada na parede da recepção. Também tinha um consultor comercial que vendia como ninguém e tratava os professores como se fossem empregados dele: ironia em reunião, recado atravessado, risada na frente dos alunos. Ela sabia de tudo. Conversou com ele duas vezes, nunca com consequência. "Ele paga metade da folha", dizia. Em um ano, saíram as três melhores professoras e, depois, a coordenadora, que levou junto metade das turmas avançadas para uma escola concorrente. No ano seguinte, o consultor também foi embora, atrás de uma proposta melhor. A parede continuou dizendo "Respeito", e a escola levou anos para se recuperar.
+
+Muito tempo depois, a Sílvia resumiu aquele ano numa frase só: "O pior não foi perder as professoras. Foi perceber que elas saíram esperando por mim, e eu não apareci". Eu conto essa história não para assustar você, mas porque ela mostra o custo real de adiar. A conversa difícil que você evita hoje não desaparece. Ela só volta mais cara, e quem paga a conta quase sempre são as pessoas que mais acreditavam em você.
 
 * * *
 

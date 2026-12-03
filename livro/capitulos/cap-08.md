@@ -34,7 +34,7 @@ Um dia, ele comentou na mesa que estava pensando em contratar um gerente e sair 
 
 "Ninguém cuida do seu negócio como você."
 
-O Fábio riu junto, mudou de assunto e pediu mais uma. Mas voltou para casa com uma sensação esquisita. Gostava daqueles caras. Tinha ido ao casamento de metade deles. E percebeu uma coisa que doeu: se quisesse crescer, não ia conseguir fazer isso ali. Ali, crescer era visto quase como traição.
+O Fábio riu junto, mudou de assunto e pediu mais uma. Mas voltou para casa com uma sensação esquisita. A esposa percebeu na hora. Perguntou o que tinha acontecido, e ele respondeu que nada, que estava só cansado. Ficou acordado até tarde, sentado na varanda, repassando a conversa. Gostava daqueles caras. Tinha ido ao casamento de metade deles. E percebeu uma coisa que doeu: se quisesse crescer, não ia conseguir fazer isso ali. Ali, crescer era visto quase como traição.
 
 Perceba que ninguém naquela mesa era mal-intencionado. Ninguém queria o mal do Fábio. Eles só estavam defendendo o normal do grupo. E o normal do grupo era o teto do grupo.
 
@@ -74,17 +74,29 @@ O formato importa menos do que o critério. Se você sai dali do mesmo tamanho q
 
 Quer ver o que um ambiente é capaz de fazer com as pessoas? Existe uma cena na vida de Davi que eu considero uma das maiores aulas de liderança de que se tem registro.
 
-Davi já tinha sido escolhido para ser o futuro rei de Israel. Mas, naquele momento, estava a anos de distância de qualquer trono. O rei Saul queria matá-lo, e ele vivia fugindo pelo deserto. Numa dessas fugas, foi se esconder numa caverna chamada Adulão.
+Davi já tinha sido escolhido para ser o futuro rei de Israel. Mas, naquele momento, estava a anos de distância de qualquer trono. O rei Saul queria matá-lo, e ele vivia fugindo pelo deserto.
 
-E aí começa a chegar gente. O texto descreve quem eram essas pessoas com uma franqueza quase engraçada: "Ajuntou-se a ele todo homem que se achava em aperto, e todo homem endividado, e todo homem amargurado de espírito, e ele se fez chefe deles; e eram com ele uns quatrocentos homens" (1 Samuel 22:2).
+Pouco antes, numa tentativa desesperada de escapar, Davi tinha ido parar numa cidade inimiga. Reconhecido, fingiu-se de louco para salvar a vida: riscava as portas e deixava a saliva escorrer pela barba, até que o rei daquele lugar mandou expulsá-lo. O jovem que tinha derrubado um gigante agora era tratado como um doido.
+
+É nesse estado que ele chega a uma caverna chamada Adulão. Humilhado, sozinho, sem exército, sem casa e sem futuro à vista.
+
+E aí começa a chegar gente. Os primeiros, diz o texto, foram os irmãos dele e toda a casa do pai. A família vem antes de qualquer outro. Depois vêm os outros. O texto descreve quem eram essas pessoas com uma franqueza quase engraçada: "Ajuntou-se a ele todo homem que se achava em aperto, e todo homem endividado, e todo homem amargurado de espírito, e ele se fez chefe deles; e eram com ele uns quatrocentos homens" (1 Samuel 22:2).
 
 Leia de novo esse currículo: em aperto, endividados, amargurados. Se Davi estivesse selecionando pela entrevista, não contrataria ninguém dali.
 
 Mas alguma coisa aconteceu dentro daquela caverna. Aqueles homens passaram a conviver, dia e noite, com alguém que tinha visão, princípios e coragem. Ouviam como Davi pensava. Viam como ele decidia. E assistiram, mais de uma vez, ao homem que estava sendo caçado ter o perseguidor nas mãos e poupar a vida dele, porque não ia chegar ao trono por atalho.
 
-Anos depois, quando a Bíblia lista os valentes de Davi, guerreiros cujos feitos são contados até hoje, a caverna de Adulão aparece no meio da lista (2 Samuel 23:13). O lugar onde chegaram os endividados e os amargurados virou parte da história dos valentes.
+Anos depois, quando a Bíblia lista os valentes de Davi, guerreiros cujos feitos são contados até hoje, a caverna de Adulão aparece no meio da lista (2 Samuel 23:13). E é justamente ali que o texto conta uma das cenas mais bonitas de toda a história de Davi.
 
-O ambiente que Davi criou ali fez diferença.
+Ele está de novo na caverna. Os filisteus ocupam Belém, a cidade onde ele cresceu. E, num momento de saudade, Davi suspira em voz alta: "Quem me dera beber da água do poço de Belém, que está junto à porta!". Não era uma ordem. Era só a vontade de um homem cansado, longe de casa.
+
+Três dos seus homens ouvem. Sem dizer nada a ninguém, atravessam o acampamento inimigo, tiram água daquele poço e voltam com ela para o líder.
+
+Imagine a cena. Davi recebe a água, olha para aqueles três homens, cobertos de poeira, que tinham arriscado a vida por um desejo que ele nem tinha pedido. E faz uma coisa surpreendente: não bebe. Derrama a água no chão, como uma oferta, e diz que não pode beber aquilo, porque era o sangue de homens que tinham colocado a vida em risco.
+
+Pense em quem eram aqueles homens quando chegaram à caverna: em aperto, endividados, amargurados. E pense em quem eles se tornaram: gente capaz de atravessar um exército por amor ao líder. E pense em quem Davi se tornou: um líder que entendeu que a lealdade daquela gente valia mais do que a própria sede.
+
+O ambiente que Davi criou ali fez diferença. E fez diferença nos dois sentidos.
 
 E existe um detalhe nessa história que eu adoro. Num dos momentos mais escuros da fuga, perseguido e esgotado, Davi também precisou de alguém. Jônatas, o melhor amigo dele, foi até o deserto encontrá-lo e, diz o texto, "fortaleceu a sua mão em Deus" (1 Samuel 23:16). Até o líder dos valentes precisou de alguém para segurar a mão dele.
 
@@ -121,6 +133,10 @@ Existem relações que existem para acolher você e relações que existem para 
 E existe um risco bem sutil. Quem muda de ambiente às vezes volta para o grupo antigo com ar de superioridade, corrigindo todo mundo, despejando os conceitos novos que aprendeu. É o mesmo orgulho de antes, com roupa nova. O caminho é outro: levar o que você aprendeu como semente, não como sermão. Quando alguém perguntar o que mudou, você conta.
 
 Foi assim que, alguns anos depois, dois amigos do bar pediram ao Fábio para conhecer o grupo novo.
+
+Ele ainda lembra do primeiro encontro com o grupo novo. Chegou cedo, sentou num canto e passou boa parte da manhã calado. Um dos participantes falava de margem com uma naturalidade que ele nunca tinha visto. Outro contava, sem vergonha nenhuma, um erro que tinha custado caro e o que tinha aprendido com ele. Na volta para casa, o Fábio disse para a esposa:
+
+— Hoje eu me senti pequeno. E foi a melhor coisa que me aconteceu em anos.
 
 A empresa dele, nesse meio-tempo, tinha dobrado de tamanho, e ele já não passava o dia no caixa. Mas, quando alguém perguntava o que tinha mudado, ele não falava de faturamento. Falava de outra coisa: "Mudou o tipo de pergunta que eu me faço".
 

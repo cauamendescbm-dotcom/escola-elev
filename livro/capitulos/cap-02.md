@@ -14,6 +14,8 @@ Quando fomos olhar de perto, os problemas técnicos apareceram rápido: nenhum i
 
 Pelo tanto que se dedicava à empresa, ele sentia que não merecia mais do que já tinha. Crescer, para ele, significava trabalhar mais, sofrer mais e ter mais dor de cabeça. Então, sem perceber, puxava o freio: não pensava em expansão, não investia em ninguém e não planejava o próximo passo. E a equipe sentia isso no ar, porque ninguém se sente parte de algo que não está indo para lugar nenhum.
 
+Eu lembro do dia em que essa ficha caiu para ele. Estávamos olhando um plano simples de abrir uma segunda unidade, num bairro vizinho, onde a demanda era óbvia. Os números fechavam com folga. E, no meio da conversa, ele empurrou o papel de volta para mim e disse, meio rindo, meio sério: "Pra quê? Pra ter o dobro de problema?" Eu perguntei de quem era aquela frase. Ele começou a responder que era dele, parou no meio, e ficou quieto. Depois disse baixinho: "Do meu pai. Ele falava isso toda vez que alguém da família pensava em abrir alguma coisa."
+
 Uma frase dita na mesa de jantar, trinta anos antes, tinha se tornado o teto da empresa.
 
 * * *
@@ -44,7 +46,7 @@ Num dos nossos encontros, enquanto revisávamos uma proposta que ela estava pres
 
 — Na minha casa, quem cobrava caro era aproveitador. Meu pai dizia que gente honesta não fica rica.
 
-Ficou em silêncio por um tempo, como se estivesse surpresa com a própria frase.
+Ficou em silêncio por um tempo, como se estivesse surpresa com a própria frase. Depois contou que se lembrava do pai voltando para casa com a marmita vazia, depois de doze horas de trabalho, e falando mal do patrão que tinha "carro do ano". Para aquela menina, cobrar caro tinha ficado, para sempre, do lado de quem explora. E ela tinha escolhido, sem nunca ter decidido conscientemente, ficar do lado do pai.
 
 A Helena era profundamente honesta, e, para continuar se sentindo honesta, precisava continuar sem lucro. A empresa dela pagava, todo mês, o preço de uma frase dita décadas antes.
 
@@ -62,11 +64,17 @@ O povo de Israel tinha saído do Egito depois de séculos de escravidão e estav
 
 Quarenta dias depois, eles voltam trazendo um cacho de uvas tão grande que dois homens precisam carregá-lo numa vara. A terra era exatamente o que tinha sido prometido. O produto era real, o mercado era real, a oportunidade era real.
 
+Imagine o acampamento naquele dia. Um povo inteiro que tinha atravessado o mar, comido maná no deserto e esperado aquele momento por anos se aglomera para ouvir o relatório. Os espias mostram as uvas, e por um instante a esperança enche o ar.
+
 Mas dez dos doze tinham outra coisa para contar. As cidades eram muradas, o povo era forte e havia gigantes. E então vem a frase que, para mim, resume este capítulo inteiro: "Éramos aos nossos olhos como gafanhotos, e assim também éramos aos olhos deles" (Nm 13:33).
 
 Perceba que eles não disseram que os gigantes os acharam pequenos. Disseram que, primeiro, eles mesmos se viram como gafanhotos. A opinião dos outros veio depois, e era apenas um espelho da opinião que eles tinham de si.
 
 Dois homens viram a mesma terra, os mesmos gigantes e as mesmas muralhas, e disseram o contrário. Josué e Calebe olharam para o mesmo cenário e afirmaram: "Vamos subir, porque certamente venceremos." Os fatos eram os mesmos; as crenças eram diferentes, e as conclusões, opostas.
+
+O efeito foi devastador. O texto diz que naquela noite o povo inteiro levantou a voz e chorou (Nm 14:1). E, na manhã seguinte, começaram a falar em escolher um novo líder para voltar ao Egito. Pense nisso: diante da maior oportunidade da vida deles, a solução que pareceu sensata foi voltar para a escravidão, porque a escravidão, pelo menos, era conhecida.
+
+Quantas vezes uma empresa faz exatamente isso? Diante de uma oportunidade real, volta para o tamanho conhecido, para o jeito de sempre, para o "pelo menos aqui eu sei onde piso".
 
 O povo preferiu acreditar nos dez. E aquela geração passou quarenta anos andando em círculos no deserto, a poucos dias de caminhada de tudo o que tinha sido prometido.
 

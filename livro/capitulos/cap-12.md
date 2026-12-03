@@ -52,7 +52,11 @@ Deixa eu te levar até a Pérsia, uns 445 anos antes de Cristo. No palácio de S
 
 Um dia chegam viajantes de Jerusalém, a terra dos pais dele. Neemias pergunta, por educação, como andam as coisas por lá, e a resposta vem como um soco: os muros da cidade estão no chão, as portas foram queimadas e o povo vive humilhado.
 
-Neemias se senta e chora. Fica dias assim.
+Neemias se senta e chora. Fica dias assim, sem comer, orando em silêncio.
+
+Agora pense comigo numa coisa. Neemias tinha um cargo persa, um salário persa e uma rotina persa. Morava no palácio mais seguro do império. Se ele tivesse esquecido quem era, aquela notícia seria só mais uma notícia ruim de um lugar distante. Mas ele não tinha esquecido. Lembra do capítulo 1, quando a gente conversou sobre o nome que Jacó recebeu e sobre a aliança que transformou aquele nome numa nação? Neemias era filho dessa aliança. Vivia longe de casa, mas sabia de onde vinha e a quem pertencia. E é por isso que a notícia doeu.
+
+Saiba que a visão nasce exatamente aí. Ela não nasce da ambição; nasce da identidade. Quem não sabe quem é acaba escrevendo a visão dos outros: a do concorrente, a da revista de negócios, a do cunhado que deu certo. Quem sabe quem é olha para os muros caídos e sente que aquilo tem a ver com ele.
 
 Ele poderia ter dito "que pena" e voltado ao trabalho. Mas aquele incômodo não foi embora. E eu quero que você guarde isto: toda visão de verdade começa exatamente aí, num incômodo que a gente decide não ignorar.
 
@@ -64,17 +68,29 @@ Na corte persa, aparecer abatido diante do rei podia custar o cargo, às vezes a
 
 Ele já sabia até de onde viria a madeira.
 
+Quer saber quanto tempo passou entre o choro e esse pedido? Pelas datas que o próprio texto registra, uns quatro meses. Quatro meses servindo vinho todos os dias, sorrindo para o rei e, por dentro, desenhando o projeto: quanto tempo levaria, que documentos seriam necessários, quem poderia ajudar. Quando a porta se abriu, ele não precisou pedir licença para pensar. Já tinha pensado.
+
+Muito empresário perde a melhor oportunidade da vida porque ela chega antes da visão. O investidor aparece, o ponto comercial vaga, o concorrente quer vender, e ele não sabe responder, porque nunca escreveu para onde queria ir. Neemias nos ensina que a visão se prepara no silêncio, para estar pronta no dia em que o rei perguntar.
+
 O rei concede tudo.
 
-Em Jerusalém, Neemias não sobe num palanque. Sai de noite, quase sozinho, e vai olhar os muros caídos com os próprios olhos. Só depois reúne o povo e diz uma coisa simples:
+Em Jerusalém, Neemias não sobe num palanque. Passa três dias quieto. Depois sai de noite, com poucos homens e um único animal, e vai olhar os muros caídos com os próprios olhos. Passa pela Porta do Vale, segue até a Porta do Monturo, contorna a cidade. Em certo trecho, os escombros são tantos que o animal não consegue passar, e ele segue a pé, pelo vale, olhando pedra por pedra. Ninguém na cidade sabe o que ele está fazendo.
+
+Eu gosto muito dessa cena, porque ela mostra uma coisa que quase nenhum líder faz: olhar a realidade antes de anunciar o futuro. De noite, sem plateia, sem ninguém arrumando a vitrine para o chefe ver. Na sua empresa, isso é olhar os números verdadeiros, ouvir o cliente que foi embora, passar no estoque sem avisar, perguntar à equipe o que ninguém tem coragem de dizer na reunião. Uma visão escrita sem esse passeio noturno é um sonho bonito. Escrita depois dele, é um plano.
+
+Só depois de ver tudo, Neemias reúne o povo e diz uma coisa simples:
 
 — Vocês estão vendo a situação em que a gente está. Vamos reconstruir esse muro.
 
-Cada família assume o trecho em frente à própria casa. Aí vem a zombaria. Depois, as ameaças. Por fim, os adversários inventam uma reunião fora da cidade, só para tirá-lo da obra. E Neemias manda uma resposta que todo empresário deveria pendurar na parede:
+Cada família assume o trecho em frente à própria casa: os ourives num ponto, os perfumistas em outro, um pai com as filhas mais adiante. Ninguém precisou de um discurso longo. Cada um sabia qual era o seu pedaço.
+
+Aí vem a zombaria. Um dos adversários olha para a obra e ri: "Se uma raposa subir nesse muro, ele desaba". Talvez você já tenha ouvido a sua versão dessa frase, como o Fábio ouviu na mesa de quinta-feira, lá no capítulo 8: "Tá ficando metido, é?". Toda visão que vale a pena é ridicularizada antes de ser respeitada. Depois, as ameaças. Por fim, os adversários inventam uma reunião fora da cidade, só para tirá-lo da obra. E Neemias manda uma resposta que todo empresário deveria pendurar na parede:
 
 — Estou fazendo uma grande obra. Não posso descer.
 
-O muro ficou pronto em cinquenta e dois dias.
+Os trabalhadores passaram a construir com uma mão e a segurar a arma com a outra. A obra não parou.
+
+O muro ficou pronto em cinquenta e dois dias. E o texto registra uma reação curiosa dos inimigos: perceberam que aquela obra não tinha sido feita só com força humana, e perderam a pose.
 
 Agora eu te peço: releia essa história pensando na sua empresa. Um incômodo que não foi ignorado. Um preparo feito antes de a oportunidade aparecer. Um pedido claro. Um diagnóstico feito pessoalmente, de noite, sem plateia. Uma visão dita de um jeito que qualquer família entendia. E a coragem de dizer não para aquilo que distraía.
 
@@ -113,6 +129,8 @@ Quando terminou, olhou para a folha e disse:
 É exatamente isso que eu desejo para você.
 
 Depois, ele dobrou a folha, colocou num envelope e escreveu na frente a data em que ia abri-lo. Parece só um ritual, mas não é. Quando você escreve à mão, desacelera. Quando fecha o envelope, assume um compromisso. E, quando sabe que um dia vai abri-lo, marca um encontro com o seu próprio futuro.
+
+Na semana seguinte, ele fez uma coisa pequena, que dizia muito. Chamou o engenheiro mais novo da equipe, aquele que ele sempre achou "verde demais", e o colocou para coordenar a visita técnica de uma obra inteira, com ele só observando. Não era a visão completa. Era o primeiro tijolo do diretor de obras que ele tinha escrito na folha. É assim que uma página começa a virar realidade: não num salto, mas numa decisão de segunda-feira.
 
 * * *
 

@@ -66,7 +66,13 @@ E mandou a carta pelas mãos do próprio Urias.
 
 Essa sequência se repete na vida de todo líder que se perde. Primeiro vem a ausência, depois o erro e, por fim, o encobrimento, que é sempre pior do que o erro original. Um adultério virou assassinato só para que ninguém ficasse sabendo.
 
-Meses se passaram, e o rei seguiu a vida como se nada tivesse acontecido. Até que o profeta Natã pediu para falar com ele e contou um caso. Numa cidade havia dois homens, um rico e um pobre. O rico tinha muitas ovelhas e bois. O pobre só tinha uma ovelhinha, criada dentro de casa, que comia do prato dele e dormia no colo dele, como uma filha. Um dia chegou uma visita à casa do rico. E o rico, para não mexer no próprio rebanho, pegou a ovelhinha do pobre e serviu ao hóspede.
+Meses se passaram, e o rei seguiu a vida como se nada tivesse acontecido. Casou-se com Bate-Seba, a criança nasceu, a corte continuou funcionando, os inimigos continuaram sendo vencidos. Por fora, tudo em ordem.
+
+Por dentro, não. Anos depois, o próprio Davi descreveu, num dos seus salmos, como foi aquele tempo de silêncio: "Enquanto eu me calei, os meus ossos se consumiam, e eu gemia o dia inteiro. A tua mão pesava sobre mim, dia e noite" (Sl 32:3-4). O homem mais poderoso do país não conseguia descansar. Esconder custa caro, e quem paga primeiro é o corpo de quem esconde.
+
+Talvez você conheça essa sensação. A decisão errada que ninguém descobriu, mas que te acorda às três da manhã. O número que você ajeitou na apresentação para o banco. A promessa ao cliente que você sabia que não ia cumprir. Ninguém vê, mas você carrega.
+
+Até que o profeta Natã pediu para falar com ele e contou um caso. Numa cidade havia dois homens, um rico e um pobre. O rico tinha muitas ovelhas e bois. O pobre só tinha uma ovelhinha, criada dentro de casa, que comia do prato dele e dormia no colo dele, como uma filha. Um dia chegou uma visita à casa do rico. E o rico, para não mexer no próprio rebanho, pegou a ovelhinha do pobre e serviu ao hóspede.
 
 Davi ficou vermelho de raiva, levantou do trono e disse que aquele homem merecia morrer.
 
@@ -79,6 +85,10 @@ Davi tinha todas as opções. Era o rei. Podia mandar prender o profeta, podia n
 — Pequei.
 
 Sem rodeio, sem "mas" e sem explicação comprida.
+
+Lembra de Jacó, no capítulo 1, precisando dizer em voz alta o nome antigo antes de receber o novo? É a mesma lei. Ninguém é restaurado enquanto ainda está defendendo a própria versão da história. A primeira palavra da mudança quase sempre é uma confissão.
+
+E foi depois dessa palavra que Davi escreveu um dos textos mais bonitos de toda a Bíblia, o Salmo 51: "Cria em mim, ó Deus, um coração puro". Observe que ele não pede um cargo novo, nem uma estratégia nova. Ele pede um coração novo. É exatamente o que este livro tenta te mostrar desde o começo: antes de consertar o CNPJ, é preciso consertar o CPF.
 
 O erro teve consequências, e Davi enfrentou cada uma delas; a Bíblia não esconde isso. Mesmo assim, ele entrou para a história como o homem segundo o coração de Deus. Errou feio, mas, quando foi confrontado, não se escondeu atrás do trono.
 
@@ -110,7 +120,13 @@ Um erro reconhecido custa uma vez. Um erro escondido cobra juros todo mês. O co
 
 O Otávio tinha um sócio oculto. Não era um ex-sócio nem uma voz do passado. Era o orgulho: um sócio que nunca erra, nunca pede ajuda e tem poder de veto sobre qualquer verdade que o deixe mal na foto.
 
-Para dar baixa nele, o Otávio não fez discurso. Na reunião seguinte, antes de qualquer número, disse:
+Quando eu mostrei a ele a ligação entre aquela segunda-feira e a equipe calada de seis meses depois, o Otávio ficou um bom tempo em silêncio. Depois me confessou que, na noite anterior àquela reunião, já sabia que o corte da verba era o motivo do resultado ruim. Tinha ensaiado no carro o que ia dizer. Chegou na porta da sala, viu todo mundo olhando para ele e, na hora, a frase que saiu foi outra: "De quem é a culpa?".
+
+"Eu não tive coragem de ser pequeno na frente deles", ele me disse.
+
+Essa frase resume o orgulho com perfeição. O orgulho não é sentir-se grande. É ter medo de parecer pequeno.
+
+Para dar baixa nesse sócio, o Otávio não fez discurso. Na reunião seguinte, antes de qualquer número, disse:
 
 — Em março eu cortei a verba de captação para cobrir uma despesa minha. Isso derrubou o nosso resultado de junho. A decisão foi minha, não de vocês. Daqui para a frente, nenhuma verba comercial é cortada sem a gente olhar junto o impacto em noventa dias. E eu preciso da ajuda de vocês para recuperar o que perdemos.
 

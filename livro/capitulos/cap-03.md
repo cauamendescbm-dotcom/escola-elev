@@ -58,7 +58,11 @@ Deixa eu te contar a história da Renata (nome alterado). Ela tinha três clíni
 
 Um homem duro, que nunca elogiou nada. Quando ela contou que ia abrir o primeiro consultório, ele riu e disse que aquilo era "coisa de quem não quer trabalhar de verdade". Quando ela abriu a segunda unidade, perguntou quanto tempo o banco ia levar para tomar tudo.
 
-Ela cresceu, faturou e ganhou o prêmio de empresária do ano da associação comercial da cidade. E, na noite da premiação, ficou olhando para a plateia, procurando um rosto que não estava lá.
+Ela cresceu, faturou e ganhou o prêmio de empresária do ano da associação comercial da cidade. Na noite da premiação, subiu ao palco de vestido novo, com o troféu de acrílico nas mãos e os holofotes no rosto. Agradeceu à equipe, aos clientes, ao marido. E, enquanto falava, os olhos dela percorriam as mesas, uma por uma, procurando um rosto que não estava lá.
+
+Ela me contou isso anos depois, e a voz ainda falhou no mesmo ponto: "Eu tinha o troféu na mão e me sentia com dezenove anos, na cozinha de casa, ouvindo que aquilo não ia dar em nada".
+
+Perceba que nenhum prêmio do mundo conseguiu responder àquela frase. E não conseguiu porque a frase não estava no palco. Estava dentro dela.
 
 O problema que ela me trouxe era técnico: "A margem caiu, a equipe não para, e eu não consigo sair da operação". E os números confirmavam. Havia uma terceira unidade aberta cedo demais, com custo fixo alto e sem uma gerente preparada, uma quarta já em negociação, o caixa apertado e a dona atendendo pessoalmente em três endereços.
 
@@ -74,11 +78,21 @@ Ela não estava construindo um negócio. Estava construindo uma prova. E prova n
 
 Agora eu quero te levar comigo para a beira de um rio.
 
-É o rio Jordão, e tem muita gente ali. João Batista está dentro da água, batizando quem chega. No meio da fila aparece um homem de uns trinta anos, vindo de Nazaré. Ninguém ali sabe exatamente quem ele é. Ele ainda não curou nenhum doente, não multiplicou nenhum pão, não fez nenhum sermão famoso. Não tem nenhum resultado para mostrar.
+É o rio Jordão, e tem muita gente ali. Gente simples, comerciantes, cobradores de impostos, soldados, todos com os pés na lama da margem, esperando a vez. João Batista está dentro da água, com a roupa de pelos de camelo encharcada, batizando quem chega. No meio da fila aparece um homem de uns trinta anos, vindo de Nazaré, uma cidadezinha da qual se dizia que nada de bom podia sair.
+
+Ninguém ali sabe exatamente quem ele é. Durante quase toda a vida, ele tinha sido conhecido como "o filho do carpinteiro". Trabalhou com madeira, com as mãos calejadas, numa oficina de interior. Ainda não curou nenhum doente, não multiplicou nenhum pão, não fez nenhum sermão famoso, não tem nenhum seguidor. Se ele tivesse que se apresentar naquele jantar do capítulo 1, não teria nenhuma conquista para colocar na frente do próprio nome.
 
 Jesus entra na água, é batizado e, quando sai, o céu se abre. Uma voz diz: "Este é o meu Filho amado, em quem me comprazo" (Mt 3:17).
 
 Perceba a ordem das coisas. Antes do primeiro milagre, veio a declaração de amor. Antes de qualquer resultado, veio a identidade. Jesus não trabalhou para ouvir aquela frase. Ele trabalhou a partir dela.
+
+E veja o que acontece logo depois. O texto conta que, dali, ele foi levado ao deserto, onde passou quarenta dias e foi tentado. E as primeiras palavras do tentador começam exatamente pelo mesmo lugar: "Se tu és Filho de Deus…". Se você é mesmo quem dizem, prove. Transforme estas pedras em pão. Jogue-se daqui de cima. Mostre resultado.
+
+Eu acho impressionante que a primeira tentação não tenha sido contra o caráter, nem contra a fé, mas contra a identidade. E a resposta de Jesus não foi provar nada. Ele não precisava provar aquilo que já tinha ouvido. Quem recebeu a aprovação antes do resultado consegue dizer não à pressão de mostrar serviço o tempo todo.
+
+Agora pense em quantas vezes essa mesma voz já falou com você. "Se você é mesmo um bom empresário, abra a segunda unidade. Se você é mesmo competente, não precisa de ajuda. Se você é mesmo um homem de sucesso, não pode tirar férias." Muitas das decisões mais caras que eu já vi empresários tomarem nasceram exatamente aí: na necessidade de provar alguma coisa para alguém.
+
+Lembra de Jacó, no capítulo 1, recebendo um nome novo depois de uma noite inteira de luta? Aqui a cena é outra, e igualmente poderosa. Jacó precisou lutar para deixar de ser quem tinha sido. Jesus recebeu o nome antes de qualquer luta, e foi justamente por isso que atravessou o deserto sem se perder. Uma identidade recebida é muito mais difícil de roubar do que uma identidade conquistada à força.
 
 Muitos empresários vivem exatamente na ordem inversa. Trabalham, faturam, crescem, abrem filial e ganham prêmio, tentando, no fundo, ouvir a frase que nunca ouviram: "Tenho orgulho de você", "Você conseguiu". A empresa vira um palco onde eles se apresentam para uma plateia de uma pessoa só, que muitas vezes nem está sentada lá.
 

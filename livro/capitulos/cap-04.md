@@ -70,13 +70,15 @@ Se você reconheceu um desses sinais, não se culpe. Apenas acenda a luz. Quem n
 
 Existe uma história muito antiga sobre exatamente isso: um homem traído pelas pessoas mais próximas e que, anos depois, recebeu nas mãos o poder de se vingar.
 
-José era o filho preferido de Jacó, e todo mundo sabia. O pai deu a ele uma túnica especial, que o destacava dos outros onze, e os irmãos odiavam aquilo. José, novo e meio ingênuo, ainda contava a eles os sonhos em que todos se curvavam diante dele.
+E ela começa numa família que você já conhece. Lembra de Jacó, o homem que lutou a noite inteira no capítulo 1 e saiu de lá com um nome novo? José era filho dele. E aqui a história te mostra uma coisa que eu acho de uma honestidade enorme: mesmo depois daquela noite, Jacó levou para dentro de casa alguns padrões antigos. Ele mesmo tinha crescido numa família em que o pai preferia um filho e a mãe preferia o outro. E repetiu a dose.
 
-Um dia, os irmãos estavam longe, cuidando do rebanho, e viram José chegando pelo campo. "Lá vem o sonhador." Arrancaram a túnica dele, jogaram o rapaz numa cisterna vazia e, enquanto comiam, decidiram vendê-lo a uma caravana que seguia para o Egito. Mancharam a túnica com sangue de bode e levaram ao pai, que chorou o filho como morto.
+José era o filho preferido, e todo mundo sabia. O pai deu a ele uma túnica especial, colorida, que o destacava dos outros onze, e os irmãos odiavam aquilo. José, novo e meio ingênuo, ainda contava a eles os sonhos em que todos se curvavam diante dele. Perceba como tudo o que a gente conversou no capítulo anterior aparece aqui: o padrão de casa passando de uma geração para a outra, e a ferida chegando, anos depois, pela mão de quem estava mais perto.
 
-José tinha dezessete anos. No Egito, virou escravo. Depois, por uma acusação falsa, foi parar na prisão, e lá ficou esquecido por alguém que tinha prometido se lembrar dele.
+Um dia, os irmãos estavam longe, cuidando do rebanho, e viram José chegando pelo campo, de longe, com a túnica brilhando ao sol. "Lá vem o sonhador." Arrancaram a túnica dele e jogaram o rapaz numa cisterna vazia. Imagine o menino lá embaixo, gritando por ajuda, ouvindo as vozes dos irmãos lá em cima. E eles, enquanto isso, sentaram para comer. Quando passou uma caravana a caminho do Egito, decidiram vendê-lo por vinte moedas de prata. Mancharam a túnica com sangue de bode e levaram ao pai, que chorou o filho como morto.
 
-Pense em tudo o que esse homem tinha motivos para carregar. Se alguém no mundo tinha o direito de se tornar um gestor desconfiado, centralizador e amargo, era ele.
+José tinha dezessete anos. No Egito, virou escravo na casa de um oficial chamado Potifar. Trabalhou com tanta competência que, em pouco tempo, cuidava de tudo o que o patrão tinha. Até que a mulher de Potifar tentou seduzi-lo, ele recusou, e ela o acusou falsamente. Foi parar na prisão por ter feito a coisa certa. Lá dentro, interpretou o sonho de um copeiro do faraó e pediu apenas uma coisa: "Lembra-te de mim quando estiveres bem". O copeiro saiu, voltou ao palácio e se esqueceu dele por mais dois anos inteiros.
+
+Pense em tudo o que esse homem tinha motivos para carregar: a traição dos irmãos, a injustiça da acusação, o esquecimento de quem tinha prometido ajudar. Três feridas, de três lugares diferentes. Se alguém no mundo tinha o direito de se tornar um gestor desconfiado, centralizador e amargo, era ele.
 
 Anos depois, José foi tirado da prisão e levado à presença do faraó. Saiu de lá governador do Egito, responsável pelos estoques de comida durante uma fome que castigava toda a região.
 
@@ -84,7 +86,9 @@ E então, um dia, os irmãos aparecem diante dele pedindo comida. Não o reconhe
 
 Tudo estava nas mãos de José. Ele podia prender, humilhar, mandar matar, e ninguém ia questionar.
 
-O texto conta que ele não aguentou. Mandou todos os egípcios saírem da sala e chorou tão alto que o choro foi ouvido no palácio. "Eu sou José, o irmão de vocês, aquele que vocês venderam para o Egito."
+E José não age de imediato. Durante um tempo, ele observa. Testa os irmãos, ouve as conversas deles sem que saibam que entende a língua, e escuta um deles dizer: "Estamos pagando pelo que fizemos com o nosso irmão". Ele se afasta para chorar escondido e volta com o rosto firme. Quem já precisou perdoar alguém de verdade sabe que esse vai e vem é real: a gente decide, se emociona, recua, decide de novo.
+
+Até que, um dia, ele não aguentou. Mandou todos os egípcios saírem da sala e chorou tão alto que o choro foi ouvido no palácio. "Eu sou José, o irmão de vocês, aquele que vocês venderam para o Egito."
 
 Anos mais tarde, quando o pai morreu, os irmãos tiveram medo de que a vingança, enfim, viesse, e se jogaram aos pés dele. José respondeu: "Não tenham medo. Vocês planejaram o mal contra mim, mas Deus o transformou em bem, para salvar a vida de muita gente".
 

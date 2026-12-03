@@ -22,7 +22,7 @@ Este livro é sobre essa pessoa. Este livro é sobre você.
 
 Eu aprendi isso do jeito difícil, ainda antes da venda.
 
-Durante a pandemia, a empresa estava no prejuízo, e eu fazia aquilo que quase todo empresário faz quando a corda aperta: mais horas, mais reuniões, mais cobrança. Eu chegava antes de todo mundo e saía depois de todo mundo, como se o problema fosse ceder pelo cansaço.
+Durante a pandemia, a empresa estava no prejuízo, e eu fazia aquilo que quase todo empresário faz quando a corda aperta: mais horas, mais reuniões, mais cobrança. Eu chegava antes de todo mundo e saía depois de todo mundo, como se o problema fosse ceder pelo cansaço. Em casa, eu estava de corpo presente e com a cabeça na planilha. Deitava pensando no caixa e acordava pensando no caixa. E quanto mais eu me esforçava, mais a sensação era a de estar correndo numa esteira: muito suor, nenhum metro percorrido.
 
 [AUTOR: duas linhas com um detalhe concreto da empresa naquele período — o segmento e uma imagem do dia a dia, como o galpão, a loja ou a sala às 22h.]
 
@@ -56,7 +56,11 @@ Israel ia escolher o seu primeiro rei. O profeta Samuel reúne as tribos, e o so
 
 Todo mundo se vira para procurá-lo, e ele não está lá.
 
+E aqui existe um detalhe que pouca gente nota. Aquela escolha diante do povo não pegou Saul de surpresa. Dias antes, Samuel já o tinha ungido em particular e dito, com todas as letras, que ele seria rei. Saul sabia. Só que, quando o tio perguntou o que o profeta tinha dito, ele contou sobre os jumentos perdidos e guardou para si a parte do reino (1Sm 10:16). Ele carregava um chamado que não tinha coragem de assumir nem dentro de casa.
+
 Precisam perguntar a Deus onde o homem se meteu, e a resposta soa quase como ironia: "Eis que está escondido entre as bagagens" (1Sm 10:22). Vão até lá, tiram o novo rei do meio das malas e dos sacos de mantimento e o colocam diante do povo. E o texto faz questão de registrar um detalhe: de pé, ele era o mais alto de todos, dos ombros para cima.
+
+Pense na cena por um instante. Um povo inteiro esperando, as tribos reunidas, o anúncio feito, e o escolhido agachado no meio das malas, torcendo para que ninguém o encontrasse. Saul sabia que era alto. O que ele não sabia era se era suficiente.
 
 Saul recebeu tudo o que se vê: altura, aparência, um reino, um exército e um profeta como conselheiro. A estrutura estava lá. Mas o homem que recebeu tudo aquilo continuava escondido entre as bagagens, e, anos depois, essa insegurança nunca resolvida virou ciúme, decisões impulsivas, desobediência bem justificada e, no fim, a perda do reino.
 

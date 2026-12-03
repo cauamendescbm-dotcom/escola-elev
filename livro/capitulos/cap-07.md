@@ -24,7 +24,11 @@ Sabe o que mais me impressionava no Roberto? Ele cuidava de cada caminhão com u
 
 Só não tinha percebido que ele mesmo era o caminhão que mais rodava. E o único que nunca entrava na oficina.
 
-Seis meses depois, o Roberto teve uma crise de ansiedade no meio de uma reunião com um cliente. Achou que estava infartando e foi parar no pronto-socorro. Não era o coração. Era o corpo apresentando uma conta que ele vinha empurrando havia anos.
+Seis meses depois, o Roberto teve uma crise de ansiedade no meio de uma reunião com um cliente. Começou com um aperto no peito, depois veio a falta de ar e o formigamento no braço. Ele pediu licença, foi até o banheiro e se olhou no espelho, suando frio. Achou que estava infartando.
+
+Foi parar no pronto-socorro. A esposa chegou meia hora depois, ainda com a bolsa no ombro e o rosto que ele disse que nunca mais vai esquecer. Ficaram horas ali, entre exames e soro, sem saber o que estava acontecendo. No fim da tarde, o médico voltou com o resultado. Não era o coração. Era o corpo apresentando uma conta que ele vinha empurrando havia anos.
+
+Ele me contou que, enquanto esperava a alta, o celular não parava de vibrar. Fornecedor, motorista, cliente. E pela primeira vez na vida ele deixou tocar. Ficou olhando para o teto da sala de observação, pensando que, se tivesse sido o coração, a empresa teria ficado sem dono naquele mesmo dia. E a família, sem ele.
 
 Quando nos encontramos de novo, ele resumiu tudo numa frase:
 
@@ -68,7 +72,13 @@ Ele dorme. Um anjo toca nele, mostra um pão assado sobre pedras quentes e uma b
 
 Só depois disso, com o corpo de pé, Elias caminha até o monte e ouve a voz que o devolve à missão. Não no vento forte, não no terremoto, não no fogo, mas num murmúrio suave.
 
-Primeiro o pão e o sono. Depois, a conversa sobre propósito.
+E existe um detalhe dessa conversa que eu considero um dos mais preciosos do texto. Duas vezes, Deus faz a mesma pergunta a Elias: "Que fazes aqui, Elias?". E duas vezes Elias responde do mesmo jeito: "Só eu fiquei". Ele está convencido de que é o último, o único, aquele sem quem tudo desaba.
+
+Não era verdade. A resposta que ele recebe é que ainda havia sete mil pessoas fiéis em Israel. Sete mil. Ele nunca esteve tão sozinho quanto se sentia. E a primeira tarefa que recebe, de volta à missão, é ir ungir um sucessor, Eliseu, alguém que caminharia ao lado dele e continuaria a obra depois.
+
+Você percebe o que aconteceu ali? O cansaço tinha convencido Elias da mesma mentira que, lá na introdução, nós chamamos de sócio oculto: "ninguém faz como eu". O remédio não foi só descanso. Foi descanso, perspectiva e gente.
+
+Primeiro o pão e o sono. Depois, a conversa sobre propósito. E, logo em seguida, alguém para dividir o caminho.
 
 Muito antes de qualquer laboratório, esse texto já registrava aquilo que hoje parece descoberta: não existe clareza, nem espiritual nem estratégica, num corpo destruído. Às vezes, antes de perguntar "qual é o meu chamado?", a pergunta certa é bem mais simples: "quando foi a última vez que eu dormi direito?".
 
@@ -141,6 +151,12 @@ Na primeira vez que fez isso, ele levou um susto maior do que com qualquer preju
 — Eu estava no vermelho fazia anos e nem sabia.
 
 Hoje o Roberto dorme sete horas, caminha quatro vezes por semana e janta com a família às terças e quintas, sem celular na mesa. E a transportadora cresceu, porque ele passou a decidir melhor.
+
+No último encontro que tivemos, ele me mostrou uma foto no celular. Não era de caminhão nem de planilha. Era dele com a esposa, numa praia, numa segunda-feira de manhã. Foram cinco dias fora, sem abrir o grupo da empresa. E a transportadora funcionou.
+
+— Sabe o que foi mais difícil? — ele me perguntou. — Não foi deixar a empresa. Foi acreditar que eu merecia parar.
+
+Talvez seja essa a frase que você precisava ouvir hoje.
 
 Talvez você esteja se sentindo exatamente como o Roberto se sentia antes do susto. Se for assim, receba isto como um convite, e não como uma cobrança: você ainda tem tempo de entrar na oficina por escolha, e não por emergência. Quando o CPF evolui, o CNPJ encontra um novo nível. E, às vezes, essa evolução começa num lugar bem pouco glamoroso: no travesseiro.
 

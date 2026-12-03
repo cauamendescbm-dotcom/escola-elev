@@ -60,6 +60,10 @@ Ele ficou um tempo calado, olhando para a mesa. Depois respondeu, com a voz baix
 
 Ali estava o verdadeiro gargalo. Não faltavam bons gerentes no mercado; faltava ao Ricardo saber quem ele era além de ser necessário. Cada problema resolvido por outra pessoa ameaçava a única definição que ele tinha de si mesmo. Os gerentes não eram demitidos por serem ruins. Eram demitidos por serem bons.
 
+Eu lembro do silêncio que ficou na sala depois daquela frase. Um homem que tinha construído tudo aquilo com as próprias mãos acabava de confessar que, sem ser indispensável, não sabia mais quem era. Não havia nada de fraco naquela confissão. Era, talvez, a coisa mais corajosa que ele tinha dito em anos.
+
+Meses depois, ele me contou uma cena que, para mim, resume a virada. Uma das linhas de produção parou numa madrugada de sexta. Antigamente, o telefone dele tocaria às duas da manhã e ele estaria na fábrica às duas e meia. Daquela vez, ele acordou às sete, olhou o celular e viu apenas uma mensagem do gerente: "Linha 2 parou às 2h, resolvemos às 4h, produção normalizada." Ele me disse que sentiu duas coisas ao mesmo tempo. Primeiro, um pequeno vazio, a velha voz perguntando "e eu?". Logo depois, um alívio que ele não sentia havia quinze anos.
+
 O Ricardo começou, então, a construir uma vida fora da fábrica. Voltou a ter tempo para a família, retomou coisas que tinha abandonado e passou a se ver como alguém que forma gente, e não como o único que sabe consertar a máquina. O terceiro gerente ficou, e a empresa voltou a crescer.
 
 O processo de contratação foi o mesmo nas três vezes. O que mudou foi o CPF.
@@ -72,7 +76,13 @@ Jacó era um negociador nato. Ainda jovem, comprou o direito de primogenitura do
 
 Fugia do irmão, Esaú, a quem tinha enganado. Fugia do passado. E, no fundo, fugia de si mesmo. O próprio nome dele carregava a ideia de "aquele que segura o calcanhar", o que passa a perna. Era assim que ele era conhecido, e era assim que ele se conhecia.
 
-Na noite antes de reencontrar o irmão, Jacó faz uma coisa curiosa: manda tudo para o outro lado do rio. Os rebanhos, os servos, a família, todo o patrimônio atravessa. E ele fica sozinho, sem nada nas mãos, sem nada para negociar e sem nada para mostrar a ninguém.
+Depois de vinte anos longe, ele finalmente decide voltar para casa. E, no caminho, os mensageiros que tinha mandado na frente voltam com uma notícia que gela o sangue: Esaú está vindo ao encontro dele, e não vem sozinho. Traz quatrocentos homens.
+
+Imagine o que passou pela cabeça de Jacó naquele momento. Vinte anos de prosperidade, de rebanhos multiplicados, de negociações bem-sucedidas, e nada daquilo servia para o que estava chegando. Ele faz o que sempre soube fazer: calcula. Divide o acampamento em dois grupos, para que pelo menos um escape. Separa presentes, centenas de cabras, ovelhas, camelos e jumentos, e manda em ondas, uma atrás da outra, tentando comprar a paz do irmão antes de olhar nos olhos dele. É o negociador tentando resolver com patrimônio uma dívida que era de caráter.
+
+Talvez você conheça essa sensação. É a de tentar resolver com dinheiro, com mais trabalho ou com mais uma estratégia algo que, lá no fundo, você sabe que é uma questão de quem você é.
+
+E então, na noite antes do reencontro, junto ao vau do rio Jaboque, Jacó faz uma coisa curiosa: manda tudo para o outro lado do rio. Os rebanhos, os servos, a família, todo o patrimônio atravessa. E ele fica sozinho, sem nada nas mãos, sem nada para negociar e sem nada para mostrar a ninguém.
 
 É ali, no escuro, que aparece um homem e luta com ele até o amanhecer (Gn 32). É uma luta longa, corpo a corpo. Jacó é ferido na coxa e, mesmo assim, não solta: "Não te deixarei ir, se não me abençoares."
 
@@ -84,9 +94,31 @@ Quem pergunta já sabe a resposta. Não é uma pergunta de informação; é uma 
 
 Perceba o que essa cena revela. A identidade nova só chegou quando o patrimônio estava do outro lado do rio, porque, enquanto estava cercado daquilo que tinha, Jacó não conseguia enxergar quem era. E, antes de receber o nome novo, ele precisou dizer em voz alta o nome velho. Ninguém se transforma sem antes ser honesto sobre quem tem sido.
 
-Ele saiu dali mancando. A nova identidade custou alguma coisa, e ele ia andar diferente pelo resto da vida, com cada passo lembrando a noite em que deixou de fugir.
+O texto registra um detalhe lindo: quando ele atravessou de volta, o sol nasceu sobre ele (Gn 32:31). Depois de vinte anos fugindo no escuro, o primeiro amanhecer do homem que não precisava mais fugir.
 
-Você não precisa vender a sua empresa para viver isso. Mas, em algum momento, vai precisar mandar o patrimônio para o outro lado do rio, nem que seja por uma noite, e ficar sozinho com a pergunta: qual é o meu nome? Eu sei que essa noite assusta. Mas é dela que nasce um nome que nenhuma crise consegue tirar de você.
+Ele saiu dali mancando. A nova identidade custou alguma coisa, e ele ia andar diferente pelo resto da vida, com cada passo lembrando a noite em que deixou de fugir. E, poucas horas depois, aconteceu aquilo que nenhuma estratégia dele tinha conseguido garantir: Esaú, o irmão que ele tanto temia, correu ao seu encontro, abraçou-o, e os dois choraram juntos (Gn 33:4). O encontro que ele tentou comprar com presentes veio como graça, depois que ele parou de fugir de si mesmo.
+
+* * *
+
+E aqui a história fica ainda maior do que um homem mudando de nome.
+
+Israel, o nome que Jacó recebeu naquela noite, passou para os filhos dele, para os netos e, com o tempo, para uma nação inteira. E existe um detalhe nessa nação que eu quero que você enxergue com calma, porque ele muda a forma como você vai olhar para a sua empresa.
+
+Israel não surgiu como um povo que um dia se juntou, conquistou um território, enriqueceu e depois resolveu escolher uma religião. A identidade daquele povo nasceu antes do território, antes do exército e antes da riqueza. Ela nasceu de uma aliança.
+
+No mundo antigo, aliança era muito mais do que um contrato. Um contrato diz o que cada parte vai entregar; uma aliança diz quem cada parte vai ser para a outra. E, por causa dessa aliança, aquela nação carregava quatro coisas que nenhuma crise conseguia apagar: uma história, que dizia de onde ela tinha vindo; uma promessa, que dizia para onde ela ia; uma identidade, que dizia quem ela era; e uma responsabilidade, que dizia o que ela devia ao mundo à sua volta.
+
+Ao longo dos séculos, essa nação passou por deserto, por guerra, por exílio, por reconstrução. E a Bíblia mostra um padrão que se repete com uma clareza impressionante: sempre que o povo se lembrava da aliança, sabia quem era, mesmo quando tinha perdido tudo. E sempre que esquecia, começava a se parecer com os vizinhos, a trocar princípios por conveniência e a chamar de flexibilidade aquilo que, na verdade, era perda de rumo.
+
+Agora eu quero que você traga isso para perto. O seu CNPJ também nasceu de uma aliança, mesmo que ninguém tenha usado essa palavra no dia em que você assinou o contrato social. Quando você abriu as portas, fez promessas, algumas em voz alta e outras em silêncio. Prometeu ao primeiro cliente que ele receberia exatamente aquilo pelo que estava pagando. Prometeu à primeira pessoa que contratou que ali haveria trabalho digno e salário em dia. E prometeu à sua família, talvez numa conversa de cozinha, que todo aquele sacrifício teria um sentido e que, no fim, seria por eles. A sua empresa também tem uma história, uma promessa, uma identidade e uma responsabilidade.
+
+E aqui está uma das verdades mais importantes deste livro: quando uma pessoa perde a consciência da própria identidade e da própria aliança, ela começa a negociar princípios que antes eram inegociáveis.
+
+Isso nunca acontece de uma vez. Primeiro é o prazo, que você empurra com uma desculpa e um "só desta vez". Depois é a qualidade, com aquele material um pouco mais barato que o cliente nem vai perceber. Depois é a palavra dada, o combinado que vira "não foi bem assim". E, quase sem você notar, chega o jantar em casa, que vira "hoje não dá", e depois "esta semana não dá", e depois um hábito. Cada concessão, sozinha, parece pequena e até razoável. Somadas, elas mudam quem você é. Até que um dia você olha para a empresa e não reconhece o lugar que fundou, e olha para o espelho e não reconhece a pessoa que fez aquelas promessas.
+
+Por isso, a pergunta "qual é o teu nome?" anda de mãos dadas com outra: "qual é a minha aliança?" Quem sabe responder às duas tem sempre um lugar para onde voltar quando se perde. E, mais adiante, quando a gente falar de cultura e de valores, você vai ver o que acontece com uma empresa inteira quando o dono esquece a aliança que fez.
+
+Você não precisa vender a sua empresa para viver o que Jacó viveu. Mas, em algum momento, vai precisar mandar o patrimônio para o outro lado do rio, nem que seja por uma noite, e ficar sozinho com as duas perguntas: qual é o meu nome, e qual é a minha aliança? Eu sei que essa noite assusta. Mas é dela que nasce um nome que nenhuma crise consegue tirar de você, e é depois dela que o sol nasce.
 
 * * *
 
@@ -137,6 +169,8 @@ Reserve uma hora sozinho, sem celular. Se puder, saia do ambiente da empresa: um
 Depois, responda à pergunta-chave deste capítulo:
 
 **Se as pessoas mais próximas de você fossem totalmente honestas, qual seria o seu "nome velho", o jeito como você tem vivido nos últimos dois anos?**
+
+Antes de ir para o Balanço, escreva no caderno mais uma coisa: a aliança que você fez quando abriu as portas. O que você prometeu, e a quem? Ao cliente, à equipe, à sua família. Pode ser que, ao escrever, você perceba alguma promessa que foi sendo negociada aos poucos. Não se condene por isso. Apenas anote. Reconhecer a aliança esquecida já é o primeiro passo para voltar a ela.
 
 No seu Balanço do CPF, preencha o campo **Ativo principal: quem eu sou além do CNPJ**. Escreva os três valores que você não negocia e, abaixo deles, os seus papéis na ordem real de prioridade: a ordem que a sua agenda confirma, e não a que soaria bonita.
 

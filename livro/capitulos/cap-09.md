@@ -26,6 +26,10 @@ O problema não foi a decisão. Foi o jeito como ela foi tomada.
 
 Ele saiu e deixou tudo na mão da equipe, sem dizer para onde a empresa ia, sem descrever o que cada um tinha de fazer e sem nenhum número para saber quem ia bem, quem precisava de ajuda e onde o dinheiro estava vazando. Treinamento, nem pensar. Ele não participava nem da contratação.
 
+Num sábado de manhã, ele passou pela loja quase por acaso, para buscar um documento. Na porta, cruzou com uma cliente antiga, dessas que compravam ali havia anos, saindo com o cachorro no colo e a cara fechada. O banho tinha sido marcado para as nove, eram quase onze, e ninguém tinha dado satisfação. Lá dentro, a atendente explicava, nervosa, que a tosadora tinha faltado e que ela não sabia se podia chamar outra pessoa, nem quanto podia pagar. O caixa estava aberto, sem ninguém. No quadro de avisos, ainda estava pregada a escala de três meses antes.
+
+Ele me contou essa cena com raiva da equipe. Eu ouvi a mesma cena e enxerguei outra coisa: uma atendente que queria resolver, mas não tinha recebido autorização para decidir nada. E aqui eu preciso que você faça uma ligação com o que viu lá no capítulo 2. A voz que ele herdou dizia que crescer dá muito trabalho. Ele não saiu da loja porque tinha decidido liderar de outro jeito. Saiu porque estava exausto e queria, finalmente, um pouco de alívio. Foi uma fuga com cara de estratégia.
+
 E veja a ironia. O dono dizia que as pessoas não tinham compromisso, mas, sem perceber, fazia exatamente a mesma coisa: não estava comprometido com a própria responsabilidade de liderar. Ele não tinha saído da operação. Tinha saído da liderança.
 
 Ele não delegou. Ele largou.
@@ -46,7 +50,11 @@ Moisés tinha tirado um povo inteiro do Egito. Eram milhares de pessoas atravess
 
 O texto de Êxodo 18 conta que Moisés se sentava de manhã e só se levantava no fim da tarde, com uma fila enorme na frente dele, o dia inteiro. Havia gente esperando horas para resolver questões que, muitas vezes, eram pequenas.
 
-Um dia, chega para visitá-lo o sogro, Jetro, um homem mais velho, que tinha cuidado de gente a vida toda. Jetro passa o dia inteiro observando, sem dizer nada. E, no fim da tarde, faz a pergunta que todo bom mentor faria:
+Um dia, chega para visitá-lo o sogro, Jetro, um homem mais velho, que tinha cuidado de gente a vida toda. E existe um detalhe nessa chegada que quase ninguém percebe e que, para mim, diz tudo. Jetro não veio sozinho. Trouxe com ele Zípora, a esposa de Moisés, e os dois filhos do casal. O texto conta que Moisés os tinha mandado de volta para a casa do sogro (Êxodo 18:2). O homem que resolvia a vida de um povo inteiro estava longe da própria mulher e dos próprios filhos. Se você leu o capítulo 6 com atenção, sabe exatamente o que isso significa.
+
+Moisés sai para receber o sogro, se inclina, abraça, conta tudo o que tinha acontecido desde o Egito. Os dois conversam até tarde. E, no dia seguinte, Jetro faz a coisa mais sábia que um mentor pode fazer antes de abrir a boca: observa.
+
+Imagine a cena. O sol subindo sobre o deserto, a tenda armada, Moisés sentado e, na frente dele, uma fila que não termina. Um homem reclama do vizinho que mudou a divisa. Uma viúva pergunta o que fazer com a herança. Dois irmãos discutem por causa de um jumento. Moisés ouve, pensa, decide, e já chama o próximo. O sol chega ao meio do céu, e a fila continua. Começa a descer, e a fila continua. Jetro passa o dia inteiro ali, quieto, olhando o genro se gastar. E, no fim da tarde, faz a pergunta que todo bom mentor faria:
 
 "Que é isso que você está fazendo com o povo? Por que você fica sentado sozinho, e todo mundo em pé diante de você, da manhã até a noite?"
 
@@ -65,6 +73,8 @@ Então, coloque essas pessoas como responsáveis por grupos de mil, de cem, de c
 E, por fim, vem a parte mais libertadora: as questões grandes eles trazem a você, e as pequenas eles mesmos resolvem.
 
 A promessa no final vale para qualquer empresa: "Assim será mais leve para você, e eles levarão a carga com você. E todo este povo irá em paz ao seu lugar".
+
+E aqui está a parte que mais me emociona nessa história. Moisés era o maior líder do seu tempo. Tinha enfrentado o faraó, atravessado o mar, falado com Deus no monte. Podia muito bem ter respondido: "Com todo o respeito, o senhor não entende o que é liderar este povo". Mas o texto diz apenas que Moisés deu ouvidos à voz do sogro e fez tudo o que ele tinha dito (Êxodo 18:24). Lembra do capítulo 5, sobre o maior da sala? O homem mais poderoso daquele deserto aceitou ser corrigido por alguém que estava ali só de visita. E foi exatamente essa humildade que salvou a liderança dele.
 
 Em paz. Quando o dono centraliza tudo, quem sofre não é só ele. A equipe também sofre: na fila, na espera, na insegurança de não poder decidir nada e no medo de errar, porque nunca foi ensinada. Centralizar parece generosidade, mas, na prática, é gargalo.
 
@@ -135,6 +145,8 @@ Isso tem pouco a ver com vaidade e muito a ver com coerência. A sua apresentaç
 José, o mesmo que você viu perdoar os irmãos, viveu isso. Quando finalmente foi chamado da prisão para falar com o faraó, a grande oportunidade da vida dele, o texto registra um detalhe que quase todo mundo pula: antes de entrar, ele "barbeou-se e mudou as suas roupas" (Gênesis 41:14). Ele não mudou quem era. Ajustou a apresentação para que quem ele era pudesse ser ouvido.
 
 E saiba que a imagem não fala só com os outros. Fala também com você. Em 2012, os pesquisadores Hajo Adam e Adam Galinsky publicaram um experimento curioso: voluntários que achavam estar vestindo um jaleco de médico se saíram melhor em tarefas de atenção do que os que achavam vestir um jaleco de pintor, embora a peça fosse a mesma. Eles chamaram isso de "cognição vestida". Uma tentativa de repetir o estudo, anos depois, não encontrou o mesmo efeito, então vale tomar o resultado com cautela. A intuição, porém, qualquer empresário reconhece: o modo como você se apresenta lembra a você mesmo que papel está ocupando.
+
+A Carla entendeu isso numa conversa só. Na reunião seguinte com o fornecedor, chegou dez minutos antes, sem jaleco, com os números da clínica numa pasta e uma pergunta preparada sobre as condições do contrato. Ela me contou depois, rindo, que o representante passou a reunião inteira olhando para ela. Nada de mágico tinha acontecido. Ela continuava sendo a mesma dentista, com o mesmo cuidado com os pacientes. Só tinha deixado de pedir desculpas, com a própria imagem, pelo lugar que já ocupava.
 
 Não se trata de parecer mais do que você é. Trata-se de parar de se apresentar como menos. Se você já não opera tudo, mas continua se vestindo, falando e se portando como quem opera tudo, as pessoas vão continuar tratando você assim, inclusive a sua equipe.
 

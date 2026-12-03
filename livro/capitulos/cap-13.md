@@ -6,7 +6,9 @@
 
 Deixa eu te contar uma história que aconteceu num fim de tarde, numa padaria de bairro. A dona, que vou chamar de Marta (nome alterado), fechava o caixa quando uma das funcionárias mais antigas pediu para conversar.
 
-Marta já se preparou para o pior. Andava cansada, a margem estava apertada e fazia meses que se perguntava se aquilo tudo valia a pena. Tinha certeza de que vinha um pedido de demissão.
+Marta acordava às quatro da manhã havia dezenove anos. Abria a porta antes de o bairro acordar, ligava o forno, conferia a massa, atendia o primeiro cliente ainda com a farinha nas mãos. Conhecia cada freguês pelo nome e pelo pedido: o pão na chapa do seu Antônio, o sonho que a dona Lúcia comprava escondido do marido diabético, a broa que o motorista do ônibus levava para a mãe.
+
+Mas, naquele fim de tarde, ela não estava pensando em nada disso. Andava cansada, a margem estava apertada, o preço da farinha tinha subido de novo, e fazia meses que se perguntava se aquilo tudo valia a pena. Quando a funcionária pediu para conversar, Marta já se preparou para o pior. Tinha certeza de que vinha um pedido de demissão.
 
 A funcionária abriu a bolsa e tirou um papel dobrado. Era o contrato da primeira casa própria dela.
 
@@ -14,7 +16,11 @@ A funcionária abriu a bolsa e tirou um papel dobrado. Era o contrato da primeir
 
 Marta ficou um tempo calada, com o contrato na mão.
 
-— Eu passei anos achando que a padaria era só a minha luta para pagar as contas — ela disse depois. — Naquele dia eu entendi que tinha uma casa de pé por causa dela.
+— Eu passei anos achando que a padaria era só a minha luta para pagar as contas — ela me disse depois. — Naquele dia eu entendi que tinha uma casa de pé por causa dela.
+
+Na segunda-feira seguinte, Marta fez uma coisa que nunca tinha feito em dezenove anos. Reuniu a equipe antes de abrir as portas e, com a permissão da funcionária, contou a história do contrato. Não fez discurso, não falou de missão nem de propósito. Só contou. E ela me disse que, naquele dia, alguma coisa mudou no balcão. As pessoas continuavam fazendo o mesmo pão, atendendo os mesmos clientes, mas agora sabiam que aquilo construía casas.
+
+A margem não subiu por causa disso, pelo menos não naquela semana. Mas Marta parou de se perguntar se valia a pena.
 
 É dessa casa que eu quero falar com você neste capítulo. E saiba que, ao final dele, você vai enxergar a sua empresa de um jeito que talvez nunca tenha enxergado.
 
@@ -36,9 +42,13 @@ Nenhuma dessas frases sai de campanha de marketing. Elas nascem de escolhas pequ
 
 Volte comigo no tempo, para cerca de 597 antes de Cristo. Naquela época, milhares de pessoas foram arrancadas de Jerusalém e levadas à força para a Babilônia. Artesãos, líderes, famílias inteiras, jogados numa cidade estrangeira, com outra língua, outros deuses e outros costumes. Imagine o clima: raiva, saudade e a sensação de que a vida tinha parado.
 
-E havia quem alimentasse isso. "Não desfaçam as malas", diziam alguns profetas. "Em dois anos a gente volta para casa." Então muita gente vivia de mala pronta. Não construía nada, não plantava nada. Só esperava a vida de verdade recomeçar.
+Um dos salmos mais tristes da Bíblia nasceu desse período: "Junto aos rios da Babilônia, ali nos assentamos e choramos". E o salmista conta um detalhe que me corta o coração: eles penduraram as harpas nos salgueiros. Gente que sabia tocar, que tinha um dom, desistiu de usá-lo. "Como cantar num lugar estranho?"
 
-Aí chega uma carta de Jeremias, que tinha ficado em Jerusalém.
+E havia quem alimentasse essa espera. Um profeta chamado Hananias garantia que em dois anos tudo voltaria a ser como antes. "Não desfaçam as malas", era a mensagem. Então muita gente vivia de mala pronta. Não construía nada, não plantava nada, não tocava harpa nenhuma. Só esperava a vida de verdade recomeçar.
+
+Talvez você conheça esse lugar. A harpa pendurada é o talento que você parou de usar porque o cenário ficou difícil: a criatividade que deu lugar à sobrevivência, a vontade de formar gente que deu lugar ao "depois eu vejo isso", o sonho de fazer a diferença no bairro que deu lugar a pagar as contas do mês.
+
+Aí chega uma carta de Jeremias, que tinha ficado em Jerusalém. Dois homens a trazem na bagagem, numa viagem de meses, atravessando o deserto até a Babilônia.
 
 O povo se reúne para ouvir. Talvez esperasse consolo, talvez um plano de fuga. O que ouve é desconcertante:
 
@@ -47,6 +57,10 @@ O povo se reúne para ouvir. Talvez esperasse consolo, talvez um plano de fuga. 
 Orar pela Babilônia? Trabalhar para que prosperasse justamente quem tinha destruído a casa deles?
 
 Sim. E a carta ainda avisa: não vão ser dois anos. Vão ser setenta.
+
+Imagine o silêncio depois dessa leitura. Setenta anos significava que muitos ali não voltariam nunca. E é justamente nesse ponto que a carta traz uma das frases mais conhecidas da Bíblia, que quase todo mundo cita sem saber o contexto: "Eu sei os planos que tenho para vocês, planos de paz e não de mal, para dar a vocês um futuro e uma esperança". Ela não foi escrita para gente em lua de mel com a vida. Foi escrita para exilados. A esperança não vinha de o cenário mudar logo. Vinha de saber quem eles eram, e de que a aliança continuava de pé mesmo longe de casa.
+
+É o que a gente conversou lá no capítulo 1: a identidade de Israel nasceu de uma aliança, e uma aliança não depende do endereço.
 
 Com uma carta, Jeremias tira aquele povo da posição de vítima que espera e o coloca na posição de quem constrói. O lugar onde estavam, por pior que fosse, era exatamente onde deveriam servir.
 

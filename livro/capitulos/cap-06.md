@@ -18,6 +18,12 @@ Quando ele finalmente entrou, a casa estava em silêncio. A esposa já tinha ido
 
 O retângulo era o celular.
 
+Ele me contou que ficou um bom tempo em pé, sozinho na cozinha, segurando aquela folha. Pensou em subir e acordar o filho. Pensou em pedir desculpas, mesmo sem saber direito pelo quê. Não fez nada disso. Dobrou o desenho com cuidado, guardou na carteira e foi dormir. Não dormiu.
+
+Na manhã seguinte, parado num sinal vermelho a caminho da empresa, tirou o papel do bolso e olhou de novo. Aquele homem de lado, com a mão ocupada e os olhos baixos, era ele. Não do jeito que ele se via, mas do jeito que o filho o via.
+
+— Foi a primeira vez em muitos anos que eu chorei dentro do carro — ele me disse.
+
 O Marcelo me contou essa história quando eu perguntei qual era o maior problema da empresa dele. Ele começou falando de margem, de equipe, de concorrência. No meio da frase, parou, ficou olhando para a mesa por um tempo e disse:
 
 — Na verdade, o maior problema não está na empresa.
@@ -64,6 +70,18 @@ O fim é trágico. Numa guerra contra os filisteus, os dois filhos levam a arca 
 
 Agora eu te convido a ler essa história de novo, com olhos de empresário. Um líder respeitado, competente na função pública, dedicado ao trabalho por décadas. Um homem que sabia exatamente o que acontecia dentro da própria casa, que falou, mas não liderou. Que tratou o problema da família como quem resolve uma pendência entre duas reuniões. E que viu desmoronar tudo o que construiu justamente pelo lado que não quis enfrentar.
 
+Existe um detalhe nessa história que, para mim, é o mais triste de todos.
+
+No mesmo santuário dormia um menino chamado Samuel, que a mãe tinha entregado a Eli para que fosse criado ali. Eli cuidava dele como aprendiz. Uma noite, o menino ouve uma voz chamando o seu nome. Levanta, corre até o quarto do velho sacerdote e diz: "Eis-me aqui, tu me chamaste". Eli, sonolento, responde que não chamou ninguém e manda o menino voltar a deitar. Isso acontece uma, duas, três vezes. Na terceira, Eli entende. É Deus quem está chamando o menino. E, com a paciência de quem já viu muita coisa, ele ensina Samuel o que responder: "Fala, Senhor, porque o teu servo ouve".
+
+Na manhã seguinte, Eli chama o menino e pede que ele não esconda nada do que ouviu. Samuel, com medo, conta tudo: a casa de Eli seria julgada, porque ele sabia o que os filhos faziam e não os conteve.
+
+Perceba a ironia. Eli foi um mentor extraordinário para o filho de outra pessoa. Ensinou Samuel a ouvir. Formou, dentro do próprio local de trabalho, um dos maiores líderes da história do seu povo. E não conseguiu fazer o mesmo pelos próprios filhos.
+
+Lembra do que conversamos no capítulo 3, sobre as três coisas que um pai imprime no filho: direção, limites e proteção? Eli deu proteção, talvez até demais. Mas nunca teve coragem de dar limite. E limite que não vem de casa costuma vir, mais tarde, da vida, e quase sempre de um jeito muito mais duro.
+
+Talvez você conheça essa dor de perto. O líder que tem paciência infinita com o estagiário e nenhuma com o filho. Que escuta o cliente até a última palavra e interrompe o cônjuge na segunda frase. Que forma pessoas na empresa e não forma ninguém em casa.
+
 Eli não era um homem mau. Era um homem ocupado.
 
 E é essa parte que mais deveria nos fazer pensar.
@@ -85,6 +103,14 @@ A Cláudia (nome alterado), dona de uma imobiliária, descobriu isso de um jeito
 A filha se levantou da mesa e disse:
 
 — Mãe, eu não sou a sua equipe.
+
+A Cláudia ficou sozinha na cozinha, com o plano de três etapas ainda na boca. Ela me contou que a primeira reação foi de irritação: "eu só estava tentando ajudar". A segunda, alguns minutos depois, foi de vergonha. Porque ela percebeu que fazia aquilo com todo mundo. Com o marido, com a mãe, com as amigas. Qualquer dor que chegava até ela virava um problema a ser resolvido, e qualquer pessoa que chorava na frente dela virava uma reunião.
+
+Naquela noite, ela bateu na porta do quarto da filha, sentou na beira da cama e ficou um tempo calada. Depois disse:
+
+— Me conta de novo. Desta vez eu só vou ouvir.
+
+A filha contou tudo outra vez. Chorou, riu no meio, chorou de novo. E, no final, não pediu solução nenhuma. Só abraçou a mãe e disse obrigada.
 
 Na empresa, a pergunta é "qual é a solução?". Em casa, muitas vezes, a pergunta certa é "você quer que eu resolva ou quer que eu só escute?". No trabalho, eficiência é virtude; em casa, pode soar como desprezo. Ninguém quer um jantar eficiente com o pai, e ninguém quer uma conversa objetiva sobre um coração partido.
 
@@ -131,6 +157,10 @@ Agora imagine tratar a sua empresa desse jeito. Atender cliente só no tempo que
 O Marcelo, do desenho na mesa da cozinha, começou com uma única mudança: a primeira hora em casa sem celular. Depois vieram as conversas de domingo. Uns seis meses mais tarde, ele me disse:
 
 — Eu achava que a empresa ia sofrer porque eu ia trabalhar menos. Ela melhorou. Porque eu parei de levar para lá o homem cansado e culpado que eu era.
+
+E ele me contou mais uma coisa. Num domingo, alguns meses depois daquela noite na garagem, o filho fez outro desenho. A mesma casa, a mesma mãe, o mesmo menino. Só que agora o pai estava no meio dos dois, de mãos dadas com o filho. E com a outra mão vazia.
+
+O Marcelo guardou esse também. Hoje os dois desenhos estão na mesma carteira, um do lado do outro. Ele diz que é o melhor relatório de resultados que já recebeu na vida.
 
 O CPF não se divide em gavetas. Quem entra na empresa às oito da manhã é a mesma pessoa que saiu de casa às sete e meia. Se a casa está em ruínas, a empresa recebe um líder em ruínas. E, quando a casa entra em ordem, a empresa recebe alguém inteiro.
 
