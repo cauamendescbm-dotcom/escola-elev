@@ -36,7 +36,7 @@ Cobra de você, porque o seu valor passa a subir e descer junto com o faturament
 
 E cobra da empresa, porque um dono que precisa dela para se sentir alguém não consegue tomar as decisões de que ela precisa. Ele não consegue delegar, porque delegar é perder um pedaço de si. Não consegue ouvir uma crítica, porque toda crítica vira ameaça. Não consegue profissionalizar a gestão, trazer um sócio, mudar o modelo ou sair do operacional, porque cada uma dessas decisões parece uma pequena morte.
 
-Por isso eu te digo, com toda a calma do mundo: a sua empresa precisa que você exista independentemente dela. Pode soar como contradição, mas o dono que não depende da empresa para saber quem é consegue fazer por ela aquilo que o dono fundido nunca consegue: decidir pelo bem dela, e não para proteger o próprio ego.
+Por isso eu te digo, com toda a calma do mundo: a sua empresa precisa que você exista independentemente dela. Só o dono que não depende dela para saber quem é consegue decidir pelo bem dela, e não para proteger o próprio ego.
 
 * * *
 
@@ -124,9 +124,7 @@ Você não precisa vender a sua empresa para viver o que Jacó viveu. Mas, em al
 
 Quando converso com empresários sobre isso, eu desenho três círculos, um dentro do outro.
 
-No centro está quem você é, independentemente do que faz ou do que tem: os seus valores, a sua fé, o seu caráter, aquilo que continuaria de pé se tudo fosse tirado. Em volta desse centro estão os seus papéis: filho, cônjuge, pai ou mãe, amigo, membro de uma comunidade e, sim, empresário. Eles são importantes, mas são papéis; mudam com o tempo, e alguns um dia terminam. E, por fora de tudo, estão as suas conquistas: a empresa, o patrimônio, a reputação. É a parte mais visível e também a mais instável.
-
-O problema começa quando essa ordem se inverte. Quando as conquistas viram o centro, qualquer crise derruba tudo. Quando o papel de empresário engole os outros papéis, você perde a família sem perceber, porque está ocupado demais sendo bem-sucedido.
+No centro está quem você é: os seus valores, a sua fé, o seu caráter, aquilo que continuaria de pé se tudo fosse tirado. Em volta, os seus papéis: filho, cônjuge, pai ou mãe, amigo e, sim, empresário. Por fora de tudo, as conquistas: a empresa, o patrimônio, a reputação, a parte mais visível e também a mais instável. O problema começa quando essa ordem se inverte e as conquistas viram o centro. Aí qualquer crise derruba tudo, e o papel de empresário engole os outros sem que você perceba.
 
 E essa ordem tem uma consequência muito prática dentro da sua empresa.
 
@@ -144,21 +142,13 @@ Um cliente grande liga pedindo quinze por cento de desconto e ameaça ir para o 
 
 O dono que sabe quem é escuta a mesma ligação e faz outra pergunta: esse desconto é bom para a empresa? Ele pode até ceder, mas, se ceder, será porque a conta fecha, e não porque o medo falou mais alto. E, se a conta não fechar, ele consegue dizer não com tranquilidade, porque o valor dele não está em jogo naquela ligação. Só o contrato está.
 
-A mesma coisa acontece com o funcionário que precisa ser desligado e continua na empresa porque o dono não suporta ser visto como "o malvado". Acontece com o sócio que precisava ouvir uma verdade e não ouviu, porque o dono tinha medo de perder a amizade. E acontece com o investimento que nunca sai do papel, porque um erro pareceria uma prova de incompetência pessoal.
+O mesmo acontece com o funcionário que precisava ser desligado, com a verdade que o sócio precisava ouvir e com o investimento que nunca sai do papel. Em cada uma dessas decisões, a pergunta escondida é a mesma: o que isso diz sobre mim? E, enquanto essa pergunta estiver no comando, a empresa vai ser governada pela autoimagem do dono, e não por aquilo que é melhor para ela. É por isso que o nome velho de Jacó importa tanto: ninguém muda de lugar sem admitir onde está.
 
-Em cada uma dessas decisões, a pergunta escondida é a mesma: o que isso diz sobre mim? E, enquanto essa pergunta estiver no comando, a empresa vai ser governada pela autoimagem do dono, e não por aquilo que é melhor para ela. É por isso que o nome velho de Jacó importa tanto: ninguém muda de lugar sem admitir onde está.
-
-Como a gente é péssimo em se enxergar sozinho, eu quero te dar uma ajuda prática. Escolha três pessoas que convivem com você de perto: alguém de casa, alguém da empresa e um amigo que não dependa de você para nada. Pergunte a cada uma delas: "Se você tivesse que descrever em três palavras o jeito como eu tenho vivido, quais seriam?" Depois, apenas escute. Não explique, não se defenda e não corrija; só anote.
-
-Provavelmente você vai ouvir palavras como "ocupado", "acelerado", "ausente", "estressado". Talvez ouça "dedicado" e "responsável" também. Observe quantas delas falam do que você faz e quantas falam de quem você é. Esse é o seu nome velho, e ele serve apenas como ponto de partida. Não é uma sentença; é o mapa do lugar de onde você vai sair.
+Como a gente é péssimo em se enxergar sozinho, peça ajuda. Pergunte a três pessoas próximas, alguém de casa, alguém da empresa e um amigo que não dependa de você, quais três palavras descrevem o jeito como você tem vivido. Escute sem se defender. Se vierem "ocupado", "acelerado", "ausente", você terá encontrado o seu nome velho. Não é uma sentença; é o mapa do lugar de onde você vai sair.
 
 * * *
 
-Talvez você esteja pensando que isso fica para quando a empresa estiver mais estável: depois da próxima meta, da próxima contratação, do próximo ano. Eu entendo, de verdade. Mas quero que você pense no risco que está correndo.
-
-Toda empresa, um dia, deixa de precisar do dono do jeito que precisa hoje. Às vezes por uma venda, às vezes por uma crise, às vezes porque ela simplesmente cresce. E o dono que construiu a identidade inteira dentro do CNPJ vive esse dia como um luto, mesmo quando tudo deu certo. Eu já vi empresário receber o maior cheque da vida e afundar na semana seguinte, não por falta de dinheiro, mas por falta de nome.
-
-Já o dono que sabe quem é atravessa as perdas. Ele sofre, claro, mas não desmorona junto com aquilo que perdeu, porque o centro dele continua no lugar.
+Talvez você esteja pensando que isso fica para depois da próxima meta. Eu entendo. Mas toda empresa, um dia, deixa de precisar do dono do jeito que precisa hoje: por uma venda, por uma crise ou porque simplesmente cresce. E o dono que construiu a identidade inteira dentro do CNPJ vive esse dia como um luto. Eu já vi empresário receber o maior cheque da vida e afundar na semana seguinte, não por falta de dinheiro, mas por falta de nome. Já o dono que sabe quem é atravessa as perdas sem desmoronar, porque o centro dele continua no lugar.
 
 A pergunta daquele jantar não é um teste de etiqueta. É um teste de fundação. E a boa notícia é que fundação se reforça, em qualquer fase da vida e em qualquer tamanho de empresa.
 
