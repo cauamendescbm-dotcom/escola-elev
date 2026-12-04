@@ -154,7 +154,7 @@ A pergunta daquele jantar não é um teste de etiqueta. É um teste de fundaçã
 
 ### Antes de virar a página
 
-Reserve uma hora sozinho, sem celular. Se puder, saia do ambiente da empresa: uma praça, um café, o carro estacionado. E escreva dez frases que comecem com "Eu sou...". Nenhuma delas pode citar a empresa, o cargo, o faturamento ou aquilo que você tem. Observe em qual frase você travou.
+Reserve uma hora sozinho, longe das telas. Se puder, saia do ambiente da empresa: uma praça, um café, o carro estacionado. E escreva dez frases que comecem com "Eu sou...". Nenhuma delas pode citar a empresa, o cargo, o faturamento ou aquilo que você tem. Observe em qual frase você travou.
 
 Depois, responda à pergunta-chave deste capítulo:
 

@@ -22,7 +22,7 @@ Este livro é sobre essa pessoa. Este livro é sobre você.
 
 Eu aprendi isso do jeito difícil, ainda antes da venda.
 
-Durante a pandemia, a empresa estava no prejuízo, e eu fazia aquilo que quase todo empresário faz quando a corda aperta: mais horas, mais reuniões, mais cobrança. Eu chegava antes de todo mundo e saía depois de todo mundo, como se o problema fosse ceder pelo cansaço. Em casa, eu estava de corpo presente e com a cabeça na planilha. Deitava pensando no caixa e acordava pensando no caixa. E quanto mais eu me esforçava, mais a sensação era a de estar correndo numa esteira: muito suor, nenhum metro percorrido.
+Durante a pandemia de 2020, a empresa estava no prejuízo, e eu fazia aquilo que quase todo empresário faz quando a corda aperta: mais horas, mais reuniões, mais cobrança. Eu chegava antes de todo mundo e saía depois de todo mundo, como se o problema fosse ceder pelo cansaço. Em casa, eu estava de corpo presente e com a cabeça na planilha. Deitava pensando no caixa e acordava pensando no caixa. E quanto mais eu me esforçava, mais a sensação era a de estar correndo numa esteira: muito suor, nenhum metro percorrido.
 
 [AUTOR: duas linhas com um detalhe concreto da empresa naquele período — o segmento e uma imagem do dia a dia, como o galpão, a loja ou a sala às 22h.]
 
@@ -44,7 +44,7 @@ Quando o dono é inseguro, a empresa centraliza tudo, porque ele não consegue c
 
 Agora inverta essa lógica. O dono seguro delega, o dono humilde aprende e o dono livre constrói parcerias em vez de trincheiras. Quando o CPF evolui, o CNPJ encontra um novo nível.
 
-Talvez você esteja pensando na economia, nos juros, nos impostos. Eles pesam, e muito. Todo ano, mais de um milhão de CNPJs são fechados no Brasil, contando os microempreendedores individuais, segundo o Mapa de Empresas do governo federal. Mas, em mais de vinte anos de vida empresarial, eu vi uma cena se repetir: empresa quebrando no setor que mais cresce no país e empresa crescendo no meio da pior crise. Quando você coloca esses casos lado a lado, percebe que a diferença raramente está no mercado. Quase sempre ela está em quem decide.
+Talvez você esteja pensando na economia, nos juros, nos impostos. Eles pesam, e muito. Todos os anos, um número enorme de empresas fecha as portas no Brasil.^[Segundo o Mapa de Empresas do governo federal, em meados da década de 2020 mais de um milhão de CNPJs eram fechados por ano no país, contando os microempreendedores individuais.] Mas, em mais de vinte anos de vida empresarial, eu vi uma cena se repetir: empresa quebrando no setor que mais cresce no país e empresa crescendo no meio da pior crise. Quando você coloca esses casos lado a lado, percebe que a diferença raramente está no mercado. Quase sempre ela está em quem decide.
 
 Não existe produto, ponto comercial ou promoção que salve uma empresa de uma gestão que não amadureceu. E não existe gestão que amadureça enquanto quem a exerce continua do mesmo tamanho.
 

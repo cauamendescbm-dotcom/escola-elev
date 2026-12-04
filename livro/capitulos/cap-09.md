@@ -84,7 +84,7 @@ Agora eu preciso fazer uma pausa, porque sei o que muita gente sente neste ponto
 
 Calma. Centralização não é falha de caráter. É falta de estrutura. A maioria das empresas que trava não trava por falta de esforço. Trava porque cresceu além da estrutura que a sustentava. Você não errou ao construir a sua empresa com as próprias mãos. Foi justamente essa força que trouxe o negócio até aqui. Só que a força que ergue uma empresa raramente é a mesma que a faz crescer.
 
-Faça um teste comigo. Se você sumisse por trinta dias, sem celular e sem e-mail, a sua empresa cresceria ou travaria?
+Faça um teste comigo. Se você sumisse por trinta dias, sem atender a ninguém e sem responder a nenhuma mensagem, a sua empresa cresceria ou travaria?
 
 Se a sua resposta foi "travaria", existe um sócio oculto sentado na sua cadeira. Você já ouviu o nome dele na introdução, e ele é difícil de reconhecer porque se parece muito com uma virtude. Ele se chama "ninguém faz como eu".
 

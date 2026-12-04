@@ -166,7 +166,7 @@ Três anos viram um ano. O ano vira o trimestre. O trimestre vira o mês, e o m�
 
 ### Antes de virar a página
 
-Reserve uma hora sem celular, num lugar tranquilo, com papel e caneta. Escreva à mão.
+Reserve uma hora longe das telas, num lugar tranquilo, com papel e caneta. Escreva à mão.
 
 Primeiro, a camada de dentro: por que a sua empresa existe, além de dar lucro? Até cinco linhas. Depois, a camada do meio: uma página no presente, como se já tivesse acontecido, contando como estão, daqui a três anos, a sua empresa, a sua casa, a sua saúde e a sua fé.
 

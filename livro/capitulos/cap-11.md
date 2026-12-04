@@ -10,7 +10,7 @@ Se você respondeu com um número exato, parabéns, você faz parte de uma minor
 
 O dono de um restaurante respondeu exatamente isso: "Uns trinta mil, mais ou menos". Disse com convicção. A casa vivia cheia, sexta e sábado tinham fila na porta, e ele trabalhava das dez da manhã à meia-noite.
 
-Pedi que ele trouxesse os números no encontro seguinte, e ele trouxe: faturamento, insumos, folha, impostos, aluguel, taxa de aplicativo e taxa de cartão. Fomos somando juntos, linha por linha. No fim, não havia trinta mil. Havia oito. E isso antes de descontar aquilo que ele pagava pela empresa sem registrar: a escola dos filhos, o plano de saúde da família, o combustível do carro do fim de semana e a fatura do cartão que ele "acertava depois".
+Pedi que ele trouxesse os números no encontro seguinte, e ele trouxe: faturamento, insumos, folha, impostos, aluguel, taxa das plataformas de venda e taxa de cartão. Fomos somando juntos, linha por linha. No fim, não havia trinta mil. Havia oito. E isso antes de descontar aquilo que ele pagava pela empresa sem registrar: a escola dos filhos, o plano de saúde da família, o combustível do carro do fim de semana e a fatura do cartão que ele "acertava depois".
 
 Descontado tudo, o restaurante dava prejuízo.
 
@@ -46,9 +46,9 @@ Talvez você esteja pensando que o seu problema é outro: "Se eu vendesse mais, 
 
 Deixa eu te mostrar uma conta.
 
-Imagine uma empresa que fatura cento e cinquenta mil reais por mês, com margem líquida de oito por cento. Sobram doze mil.
+Imagine uma empresa com margem líquida de oito por cento. Para a conta ficar concreta, digamos que ela fature cento e cinquenta mil reais por mês: sobram doze mil.
 
-Agora imagine que essa empresa, sem vender um real a mais, sem contratar ninguém e sem abrir filial, só arrumando a casa, ganhe quatro pontos de margem. Ela fecha os vazamentos, renegocia com fornecedores, corta o custo fixo que não gera resultado, cobra melhor quem está devendo e para de pagar as contas pessoais do dono. A margem vai de oito para doze por cento, e o lucro vai de doze para dezoito mil por mês. São cinquenta por cento a mais, ou setenta e dois mil reais a mais por ano.
+Agora imagine que essa empresa, sem vender um real a mais, sem contratar ninguém e sem abrir filial, só arrumando a casa, ganhe quatro pontos de margem. Ela fecha os vazamentos, renegocia com fornecedores, corta o custo fixo que não gera resultado, cobra melhor quem está devendo e para de pagar as contas pessoais do dono. A margem vai de oito para doze por cento, e o lucro vai de doze para dezoito mil por mês. São cinquenta por cento a mais de lucro. E repare que essa proporção vale para qualquer tamanho de empresa: quatro pontos de margem, sobre uma margem de oito, aumentam o lucro pela metade.
 
 Sem vender mais. Só organizando.
 

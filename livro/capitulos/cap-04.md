@@ -158,7 +158,7 @@ Perdoar a si mesmo é isso: cair em si, assumir o que fez, reparar o que der par
 
 ### Antes de virar a página
 
-Separe trinta minutos, sem celular, e responda com calma.
+Separe trinta minutos, sem notificações por perto, e responda com calma.
 
 1. Quem, ligado ao seu trabalho, você ainda não consegue mencionar sem sentir o estômago apertar? E o que essa mágoa está custando hoje, nas suas decisões, na sua equipe e na sua casa?
 2. Qual regra da sua empresa nasceu de uma ferida, e não de uma estratégia?
