@@ -1,6 +1,6 @@
 ---
 title: "Proposta Editorial"
-subtitle: "Seu CPF está travando seu CNPJ · Sócios Ocultos — Como deixar de ser o teto da sua empresa e se tornar o líder que ela precisa"
+subtitle: "Nunca foi o CNPJ. Sempre foi você. — Como deixar de ser o teto da sua empresa e se tornar o líder que ela precisa"
 author: "Gustavo Nardi"
 ---
 
@@ -12,7 +12,7 @@ author: "Gustavo Nardi"
 
 | | |
 |---|---|
-| **Título** | Em definição entre duas opções: **Seu CPF está travando seu CNPJ** ou **Sócios Ocultos** |
+| **Título** | **Nunca foi o CNPJ. Sempre foi você.** |
 | **Subtítulo (definitivo)** | *Como deixar de ser o teto da sua empresa e se tornar o líder que ela precisa* |
 | **Autor** | Gustavo Nardi |
 | **Gênero** | Negócios, liderança e desenvolvimento pessoal, com base em princípios bíblicos |
@@ -145,7 +145,7 @@ O livro ocupa um espaço pouco explorado: a **interseção entre gestão empresa
 
 # 11. Extensões do livro
 
-- Palestra e imersão **Sócios Ocultos**
+- Palestra e imersão **Sócios Ocultos**, com base no conceito central do livro
 - Diagnóstico online **O-D-L** e **Balanço do CPF**
 - Caderno de exercícios (workbook)
 - Edição para empresas, com material para rodas de conversa com a equipe

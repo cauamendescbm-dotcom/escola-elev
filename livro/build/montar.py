@@ -60,7 +60,7 @@ ref.save(os.path.join(AQUI, "reference.docx"))
 
 partes = [os.path.join(LIVRO, "00-capa.md")] + sorted(glob.glob(os.path.join(LIVRO, "capitulos", "cap-*.md")))
 partes = [p for p in partes if os.path.exists(p)]
-saida = os.path.join(LIVRO, "Meu-CNPJ-precisa-de-um-CPF-manuscrito.docx")
+saida = os.path.join(LIVRO, "Nunca-foi-o-CNPJ-manuscrito.docx")
 subprocess.run(["pandoc", *partes, "-f", "markdown-implicit_figures", "-o", saida,
                 "--reference-doc", os.path.join(AQUI, "reference.docx"), "--toc", "--toc-depth=2",
                 "-M", "toc-title=Sumário", "-M", "lang=pt-BR"], check=True)

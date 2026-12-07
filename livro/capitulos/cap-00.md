@@ -16,6 +16,8 @@ Eu levei um tempo para entender o que tinha acontecido, e a conclusão a que che
 
 Processo não decide em dia de crise. Indicador não perdoa um sócio. Organograma não forma ninguém. Quem faz tudo isso é uma pessoa, e toda empresa, mais cedo ou mais tarde, encontra o limite da pessoa que está sentada na cadeira de dono.
 
+Foi ali que eu entendi a frase que dá nome a este livro, e que talvez você precise ouvir hoje, com toda a calma do mundo: nunca foi o CNPJ. Sempre foi você.
+
 Este livro é sobre essa pessoa. Este livro é sobre você.
 
 * * *

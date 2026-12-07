@@ -1,5 +1,5 @@
 ---
-title: "Meu CNPJ precisa de um CPF"
+title: "Nunca foi o CNPJ. Sempre foi você."
 subtitle: "Como deixar de ser o teto da sua empresa e se tornar o líder que ela precisa"
 author: "Gustavo Nardi"
 ---
