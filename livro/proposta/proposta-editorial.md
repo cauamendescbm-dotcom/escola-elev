@@ -18,7 +18,7 @@ author: "Gustavo Nardi"
 | **Gênero** | Negócios, liderança e desenvolvimento pessoal, com base em princípios bíblicos |
 | **Extensão** | Cerca de 46 mil palavras: introdução, 14 capítulos em cinco partes, carta ao leitor e apêndices |
 | **Estimativa de páginas** | Entre 160 e 180 páginas no formato 16 × 23 cm |
-| **Situação do manuscrito** | Completo, na quarta versão, já revisado em estrutura e linguagem. Falta incluir cinco trechos pessoais curtos do autor, já mapeados. |
+| **Situação do manuscrito** | Completo, em revisão final |
 | **Material anexo** | Introdução e Capítulo 1 completos |
 
 # 2. O livro em um parágrafo
@@ -118,19 +118,9 @@ O livro ocupa um espaço pouco explorado: a **interseção entre gestão empresa
 
 É fundador do Grupo ELEV, dedicado à formação de líderes e empresários por meio da Escola ELEV, do Método ELEV e do Mastermind ELEV. Mentor de empresários, acompanha donos de empresas na transição de operador para líder, unindo gestão, princípios e fé.
 
-[PREENCHER: formação, prêmios, empresas, participações relevantes, número de empresários acompanhados.]
 
-# 9. Plataforma e alcance
 
-| Canal | Números |
-|---|---|
-| Instagram | [PREENCHER] seguidores |
-| YouTube | [PREENCHER] inscritos |
-| Alunos e mentorados (Escola, Método e Mastermind ELEV) | [PREENCHER] por ano |
-| Masterclasses e palestras | [PREENCHER] eventos por ano, [PREENCHER] participantes |
-| Lista de contatos (e-mail e WhatsApp) | [PREENCHER] |
-
-# 10. Plano de divulgação
+# 9. Plano de divulgação
 
 1. **Pré-venda (60 a 90 dias antes)**, com bônus exclusivo: o diagnóstico O-D-L online e uma aula ao vivo sobre os sócios ocultos.
 2. **Concentração das vendas na semana de lançamento**, para buscar as listas de mais vendidos.
@@ -141,22 +131,10 @@ O livro ocupa um espaço pouco explorado: a **interseção entre gestão empresa
 7. **Imprensa e podcasts** de negócios, liderança e fé.
 8. **Venda corporativa**, com o livro presenteado por empresas a líderes e gestores.
 
-**Compromisso de compra do autor:** [PREENCHER] exemplares no lançamento.
 
-# 11. Extensões do livro
+# 10. Extensões do livro
 
 - Palestra e imersão **Sócios Ocultos**, com base no conceito central do livro
 - Diagnóstico online **O-D-L** e **Balanço do CPF**
 - Caderno de exercícios (workbook)
 - Edição para empresas, com material para rodas de conversa com a equipe
-
-# 12. Cronograma
-
-| Etapa | Data |
-|---|---|
-| Manuscrito final, com os trechos pessoais incluídos | [PREENCHER] |
-| Lançamento desejado | [PREENCHER] |
-
-# 13. Contato
-
-Gustavo Nardi · [PREENCHER: e-mail] · [PREENCHER: telefone] · [PREENCHER: Instagram]
